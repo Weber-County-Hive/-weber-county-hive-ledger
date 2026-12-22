@@ -3,7 +3,7 @@
 // Every figure comes from disclosures.utah.gov filings recorded in the Hive's research notes.
 window.LEDGER_PAGE = {
  "industry": "Energy Money",
- "updated": "September 30, 2026",
+ "updated": "December 22, 2026",
  "donors": [
   {
    "id": "pacificorp",
@@ -124,99 +124,728 @@ window.LEDGER_PAGE = {
    "name": "EnergySolutions",
    "kind": "company",
    "industry": "Energy",
-   "years": {},
+   "years": {
+    "2018": 112068.7,
+    "2019": 48450.0,
+    "2020": 64400.0,
+    "2021": 54107.22,
+    "2022": 106775.0,
+    "2023": 55025.0,
+    "2024": 159100.0,
+    "2025": 45000.0,
+    "2026": 51520.51
+   },
    "yearsChecked": "2018-2026",
    "yearsZero": [],
-   "total": 270167.61,
-   "totalBasis": "Contributions out, 2018-2026: $95,167.61 to institutional recipients and Sean Reyes, 2018-2021, plus $175,000 already confirmed for 2022-2026. No year-by-year totals are on file, so 'years' is left empty.",
+   "total": 696446.43,
+   "totalBasis": "Every gift on the state's contribution search for report years 2018-2026, both spellings, 458 gifts, read Dec. 22, 2026.",
    "complete": false,
-   "gaps": "Individual $200-$2,000 legislator checks for 2018-2021 not tallied because of volume; the true all-time total is higher. No per-year totals for 2022-2026.",
-   "cox": 17500,
+   "gaps": "Whether the $13,667.61 gift with the Las Vegas PO box came from this company. $750 went to ActBlue Utah, which passes gifts on to candidates and could be reported twice. 2026 runs through 11/23/2026; more reports are due.",
+   "cox": 17500.0,
    "recipients": [
     {
-     "name": "Utah House Republican Election Committee (UHREC)",
-     "amount": 73500,
-     "note": "2018 $6,500; 2019 $5,000; 2022 $2,000; 2023 $7,500; 2024 $52,500 (incl. $50,000 on 9/6/2024)"
-    },
-    {
-     "name": "Sean Reyes",
-     "amount": 22167.61,
-     "note": "Then-Attorney General, 2018-2021"
-    },
-    {
      "name": "Utah Republican Senate Campaign Committee (URSCC)",
-     "amount": 20500,
-     "note": "2018-2021"
+     "amount": 93750.0,
+     "note": "2018 $10,000; 2019 $4,500; 2020 $4,000; 2021 $4,500; 2022 $3,750; 2023 $8,000; 2024 $55,000; 2026 $4,000 (incl. $50,000 on 9/6/2024)"
+    },
+    {
+     "name": "Utah House Republican Election Committee (UHREC)",
+     "amount": 85000.0,
+     "note": "2018 $6,500; 2019 $5,000; 2020 $2,500; 2021 $2,500; 2022 $2,000; 2023 $7,500; 2024 $55,000; 2026 $4,000 (incl. $50,000 on 9/6/2024)"
+    },
+    {
+     "name": "Lincoln Hill PAC",
+     "amount": 45000.0,
+     "note": "2022 $20,000; 2023 $5,000; 2024 $20,000"
+    },
+    {
+     "name": "Our Schools Now",
+     "amount": 25000.0,
+     "note": "2018 $25,000. A 2018 ballot-measure group"
     },
     {
      "name": "House Speaker Leadership PAC",
-     "amount": 20000,
-     "note": "2024-2026"
+     "amount": 25000.0,
+     "note": "2024 $5,000; 2025 $10,000; 2026 $10,000"
     },
     {
      "name": "Wilson Leadership PAC",
-     "amount": 19000,
-     "note": "2019-2022"
+     "amount": 19000.0,
+     "note": "2019 $3,500; 2020 $5,000; 2021 $2,500; 2022 $8,000"
+    },
+    {
+     "name": "J. Stuart Adams",
+     "amount": 18500.0,
+     "note": "2018 $3,000; 2019 $2,500; 2020 $3,500; 2021 $2,500; 2022 $7,000"
     },
     {
      "name": "Bridger Bolinder",
-     "amount": 18500,
+     "amount": 18500.0,
      "note": "2022 $1,000; 2024 $11,000; 2025 $6,500"
     },
     {
      "name": "Spencer Cox",
-     "amount": 17500,
+     "amount": 17500.0,
      "note": "2019 $2,500; 2025 $7,500; 2026 $7,500"
     },
     {
      "name": "Mike McKell",
-     "amount": 12000,
-     "note": "2022, 2023, 2025, 2026"
-    },
-    {
-     "name": "Derek Brown",
-     "amount": 10000,
-     "note": "Two $5,000 checks, 10/15/2025"
-    },
-    {
-     "name": "Utah Republican Party (State)",
-     "amount": 7000,
-     "note": "2018"
-    },
-    {
-     "name": "J. Stuart Adams",
-     "amount": 7000,
-     "note": "2022"
-    },
-    {
-     "name": "Mike Schultz",
-     "amount": 5700,
-     "note": "2022 $4,500; 2023 $1,200"
-    },
-    {
-     "name": "Kirk Cullimore",
-     "amount": 5000,
-     "note": "2022 $4,000; 2023 $1,000"
+     "amount": 16700.0,
+     "note": "2018 $2,000; 2020 $2,700; 2022 $4,000; 2023 $2,500; 2025 $3,000; 2026 $2,500"
     },
     {
      "name": "Jerry Stevenson",
-     "amount": 5000,
-     "note": "2022 $4,000; 2023 $1,000"
+     "amount": 14500.0,
+     "note": "2018 $3,000; 2019 $3,000; 2020 $1,000; 2021 $2,500; 2022 $4,000; 2023 $1,000"
+    },
+    {
+     "name": "Evan Vickers",
+     "amount": 12500.0,
+     "note": "2018 $2,000; 2019 $1,000; 2020 $1,000; 2021 $2,500; 2022 $5,000; 2023 $1,000"
+    },
+    {
+     "name": "Northern Utah Legislative PAC",
+     "amount": 12500.0,
+     "note": "2022 $5,000; 2024 $2,500; 2026 $5,000"
+    },
+    {
+     "name": "Ann Millner",
+     "amount": 10250.0,
+     "note": "2018 $2,000; 2019 $1,000; 2020 $1,750; 2021 $1,000; 2022 $4,000; 2023 $500"
+    },
+    {
+     "name": "Daniel Hemmert",
+     "amount": 10000.0,
+     "note": "2018 $4,000; 2019 $4,000; 2020 $2,000"
+    },
+    {
+     "name": "Derek Brown",
+     "amount": 10000.0,
+     "note": "2025 $10,000"
+    },
+    {
+     "name": "Francis Gibson",
+     "amount": 9000.0,
+     "note": "2018 $2,500; 2020 $4,000; 2021 $2,500"
+    },
+    {
+     "name": "Kirk Cullimore",
+     "amount": 8750.0,
+     "note": "2018 $500; 2019 $500; 2020 $1,750; 2022 $5,000; 2023 $1,000"
+    },
+    {
+     "name": "Mike Schultz",
+     "amount": 8700.0,
+     "note": "2020 $2,000; 2021 $1,000; 2022 $4,500; 2023 $1,200"
+    },
+    {
+     "name": "Sean Reyes",
+     "amount": 8500.0,
+     "note": "2018 $5,000; 2019 $1,500; 2020 $2,000. Then-Attorney General. A $13,667.61 gift on 4/2/2021 is not counted; see the note"
+    },
+    {
+     "name": "Scott Sandall",
+     "amount": 8200.0,
+     "note": "2018 $2,000; 2020 $1,000; 2021 $1,000; 2022 $3,000; 2023 $1,200"
+    },
+    {
+     "name": "Curtis Bramble",
+     "amount": 7500.0,
+     "note": "2018 $2,500; 2019 $1,000; 2021 $1,000; 2022 $3,000"
+    },
+    {
+     "name": "Daniel Thatcher",
+     "amount": 7300.0,
+     "note": "2018 $3,300; 2020 $750; 2022 $3,250"
+    },
+    {
+     "name": "Utah Republican Party (State)",
+     "amount": 7000.0,
+     "note": "2018 $7,000"
+    },
+    {
+     "name": "Daniel McCay",
+     "amount": 7000.0,
+     "note": "2019 $3,500; 2021 $750; 2023 $750; 2025 $2,000"
+    },
+    {
+     "name": "Carl Albrecht",
+     "amount": 6750.0,
+     "note": "2018 $750; 2020 $500; 2021 $750; 2022 $1,750; 2023 $1,000; 2026 $2,000"
+    },
+    {
+     "name": "Joel Ferry",
+     "amount": 6250.0,
+     "note": "2018 $500; 2020 $1,750; 2021 $1,000; 2022 $3,000"
+    },
+    {
+     "name": "Lincoln Fillmore",
+     "amount": 6250.0,
+     "note": "2018 $500; 2019 $500; 2020 $1,500; 2021 $750; 2022 $1,000; 2023 $1,000; 2026 $1,000"
+    },
+    {
+     "name": "Gene Davis",
+     "amount": 5200.0,
+     "note": "2018 $1,000; 2019 $1,200; 2020 $2,000; 2021 $1,000"
+    },
+    {
+     "name": "Salt Lake County Legislative PAC",
+     "amount": 5000.0,
+     "note": "2018 $5,000"
     },
     {
      "name": "Hughes Leadership PAC",
-     "amount": 5000,
-     "note": "Single check, 5/17/2019"
+     "amount": 5000.0,
+     "note": "2019 $5,000"
+    },
+    {
+     "name": "Jon Hawkins",
+     "amount": 4650.0,
+     "note": "2018 $300; 2020 $1,350; 2021 $250; 2022 $500; 2023 $750; 2024 $1,500"
+    },
+    {
+     "name": "Jefferson Moss",
+     "amount": 4590.75,
+     "note": "2018 $290.75; 2020 $600; 2021 $1,000; 2022 $1,500; 2023 $1,200"
+    },
+    {
+     "name": "Jim Dunnigan",
+     "amount": 4500.0,
+     "note": "2018 $1,000; 2020 $500; 2021 $750; 2023 $750; 2025 $500; 2026 $1,000"
+    },
+    {
+     "name": "Adams Leadership PAC",
+     "amount": 4000.0,
+     "note": "2020 $1,000; 2021 $1,000; 2023 $1,000; 2024 $1,000"
+    },
+    {
+     "name": "Casey Snider",
+     "amount": 4000.0,
+     "note": "2021 $500; 2022 $1,750; 2023 $1,000; 2026 $750"
+    },
+    {
+     "name": "Don L Ipson",
+     "amount": 3750.0,
+     "note": "2018 $1,000; 2019 $750; 2020 $1,000; 2022 $1,000"
+    },
+    {
+     "name": "Karen Mayne",
+     "amount": 3750.0,
+     "note": "2019 $1,000; 2020 $1,250; 2021 $1,000; 2022 $500"
+    },
+    {
+     "name": "John Knotwell",
+     "amount": 3500.0,
+     "note": "2018 $2,500; 2019 $1,000"
+    },
+    {
+     "name": "Bradley Last",
+     "amount": 3500.0,
+     "note": "2018 $1,000; 2020 $1,500; 2021 $1,000"
+    },
+    {
+     "name": "Central Utah GOP House PAC",
+     "amount": 3500.0,
+     "note": "2019 $1,000; 2024 $2,500"
+    },
+    {
+     "name": "Ryan Wilcox",
+     "amount": 3500.0,
+     "note": "2020 $500; 2023 $500; 2025 $2,500"
+    },
+    {
+     "name": "Robert Spendlove",
+     "amount": 3300.0,
+     "note": "2020 $600; 2021 $500; 2022 $1,000; 2023 $1,200"
+    },
+    {
+     "name": "Jordan Teuscher",
+     "amount": 3300.0,
+     "note": "2021 $300; 2022 $750; 2023 $500; 2025 $750; 2026 $1,000"
+    },
+    {
+     "name": "Douglas Sagers",
+     "amount": 3250.0,
+     "note": "2018 $750; 2020 $750; 2021 $1,000; 2022 $750"
+    },
+    {
+     "name": "SenDemPAC",
+     "amount": 3000.0,
+     "note": "2018 $2,000; 2019 $1,000"
+    },
+    {
+     "name": "Jason Thompson",
+     "amount": 3000.0,
+     "note": "2026 $3,000"
+    },
+    {
+     "name": "Christine Watkins",
+     "amount": 2900.0,
+     "note": "2018 $300; 2020 $600; 2021 $500; 2022 $500; 2023 $1,000"
+    },
+    {
+     "name": "Karianne Lisonbee",
+     "amount": 2900.0,
+     "note": "2021 $500; 2022 $1,000; 2023 $1,400"
+    },
+    {
+     "name": "Keven Stratton",
+     "amount": 2800.0,
+     "note": "2021 $500; 2022 $800; 2023 $750; 2026 $750"
+    },
+    {
+     "name": "Keith Grover",
+     "amount": 2750.0,
+     "note": "2018 $500; 2021 $1,000; 2022 $500; 2023 $750"
+    },
+    {
+     "name": "Jacob Anderegg",
+     "amount": 2550.0,
+     "note": "2019 $500; 2021 $750; 2022 $1,300"
+    },
+    {
+     "name": "Wayne Niederhauser",
+     "amount": 2500.0,
+     "note": "2018 $2,500"
+    },
+    {
+     "name": "Conservative Caucus PAC",
+     "amount": 2500.0,
+     "note": "2020 $2,500"
+    },
+    {
+     "name": "Utah County Legislative PAC",
+     "amount": 2500.0,
+     "note": "2026 $2,500"
+    },
+    {
+     "name": "Brady Brammer",
+     "amount": 2350.0,
+     "note": "2018 $300; 2020 $300; 2021 $250; 2023 $500; 2026 $1,000"
+    },
+    {
+     "name": "Ronald Winterton",
+     "amount": 2200.0,
+     "note": "2018 $1,000; 2020 $500; 2022 $500; 2025 $200"
+    },
+    {
+     "name": "Walter Brooks",
+     "amount": 2050.0,
+     "note": "2020 $300; 2021 $250; 2022 $750; 2023 $750"
+    },
+    {
+     "name": "Salt Lake County Republican Party",
+     "amount": 2000.0,
+     "note": "2018 $2,000"
+    },
+    {
+     "name": "Todd Weiler",
+     "amount": 2000.0,
+     "note": "2019 $1,000; 2021 $1,000"
+    },
+    {
+     "name": "Darlene Pierucci",
+     "amount": 2000.0,
+     "note": "2021 $250; 2025 $750; 2026 $1,000"
+    },
+    {
+     "name": "Michael Kennedy",
+     "amount": 2000.0,
+     "note": "2021 $1,000; 2022 $1,000"
+    },
+    {
+     "name": "Cory Maloy",
+     "amount": 1900.0,
+     "note": "2018 $300; 2020 $300; 2021 $250; 2022 $300; 2023 $750"
+    },
+    {
+     "name": "Cheryl Acton",
+     "amount": 1800.0,
+     "note": "2018 $250; 2020 $300; 2021 $250; 2022 $500; 2023 $500"
+    },
+    {
+     "name": "Merrill Nelson",
+     "amount": 1800.0,
+     "note": "2020 $800; 2021 $1,000"
+    },
+    {
+     "name": "Stewart Barlow",
+     "amount": 1750.0,
+     "note": "2018 $1,000; 2021 $250; 2023 $500"
+    },
+    {
+     "name": "David Buxton",
+     "amount": 1750.0,
+     "note": "2018 $500; 2019 $500; 2021 $750"
+    },
+    {
+     "name": "Douglas Welton",
+     "amount": 1750.0,
+     "note": "2021 $250; 2024 $1,500"
+    },
+    {
+     "name": "Utah Taxpayers Association PAC",
+     "amount": 1550.0,
+     "note": "2022 $375; 2023 $375; 2024 $400; 2025 $400"
+    },
+    {
+     "name": "Katrina Hall",
+     "amount": 1550.0,
+     "note": "2023 $800; 2026 $750"
+    },
+    {
+     "name": "Timothy Hawkes",
+     "amount": 1500.0,
+     "note": "2018 $500; 2020 $500; 2021 $500"
+    },
+    {
+     "name": "Tourism Works PAC",
+     "amount": 1500.0,
+     "note": "2019 $1,500"
+    },
+    {
+     "name": "Derrin Owens",
+     "amount": 1500.0,
+     "note": "2020 $300; 2022 $1,000; 2023 $200"
+    },
+    {
+     "name": "Steven Eliason",
+     "amount": 1350.0,
+     "note": "2020 $600; 2021 $250; 2024 $500"
+    },
+    {
+     "name": "Mike Winder",
+     "amount": 1350.0,
+     "note": "2020 $1,100; 2021 $250"
+    },
+    {
+     "name": "Jeff Stenquist",
+     "amount": 1300.0,
+     "note": "2018 $250; 2020 $300; 2022 $250; 2023 $500"
+    },
+    {
+     "name": "Jefferson Burton",
+     "amount": 1300.0,
+     "note": "2020 $1,050; 2021 $250"
+    },
+    {
+     "name": "Karen Peterson",
+     "amount": 1300.0,
+     "note": "2022 $500; 2023 $300; 2024 $500"
+    },
+    {
+     "name": "Jason Kyle",
+     "amount": 1300.0,
+     "note": "2023 $500; 2024 $300; 2025 $500"
+    },
+    {
+     "name": "Timothy Jimenez",
+     "amount": 1250.0,
+     "note": "2023 $1,250"
+    },
+    {
+     "name": "Jill Koford",
+     "amount": 1250.0,
+     "note": "2026 $1,250"
+    },
+    {
+     "name": "Susan Pulsipher",
+     "amount": 1150.0,
+     "note": "2018 $300; 2020 $300; 2021 $250; 2023 $300"
+    },
+    {
+     "name": "Mark Strong",
+     "amount": 1150.0,
+     "note": "2020 $600; 2021 $250; 2023 $300"
+    },
+    {
+     "name": "Kelly Miles",
+     "amount": 1050.0,
+     "note": "2020 $300; 2021 $250; 2022 $500"
+    },
+    {
+     "name": "Calvin Musselman",
+     "amount": 1050.0,
+     "note": "2020 $300; 2021 $250; 2023 $500"
+    },
+    {
+     "name": "Utah House Democratic Leadership Council",
+     "amount": 1000.0,
+     "note": "2018 $500; 2024 $500"
+    },
+    {
+     "name": "David Hinkins",
+     "amount": 1000.0,
+     "note": "2018 $1,000"
+    },
+    {
+     "name": "Ken Ivory",
+     "amount": 1000.0,
+     "note": "2018 $500; 2024 $500"
+    },
+    {
+     "name": "Paul Ray",
+     "amount": 1000.0,
+     "note": "2021 $1,000"
+    },
+    {
+     "name": "Chris Wilson",
+     "amount": 1000.0,
+     "note": "2022 $1,000"
+    },
+    {
+     "name": "H. Hall",
+     "amount": 950.0,
+     "note": "2020 $700; 2021 $250"
+    },
+    {
+     "name": "John Johnson",
+     "amount": 950.0,
+     "note": "2021 $750; 2023 $200"
+    },
+    {
+     "name": "Marsha Judkins",
+     "amount": 850.0,
+     "note": "2018 $300; 2021 $250; 2023 $300"
+    },
+    {
+     "name": "Paul Cutler",
+     "amount": 800.0,
+     "note": "2023 $800"
+    },
+    {
+     "name": "Anthony Loubet",
+     "amount": 800.0,
+     "note": "2023 $800"
+    },
+    {
+     "name": "Kay Christofferson",
+     "amount": 750.0,
+     "note": "2020 $500; 2021 $250"
+    },
+    {
+     "name": "ActBlue Utah",
+     "amount": 750.0,
+     "note": "2021 $750"
+    },
+    {
+     "name": "Wayne Harper",
+     "amount": 750.0,
+     "note": "2021 $750"
+    },
+    {
+     "name": "Norman Thurston",
+     "amount": 750.0,
+     "note": "2021 $250; 2023 $200; 2024 $300"
+    },
+    {
+     "name": "Val Peterson",
+     "amount": 750.0,
+     "note": "2023 $750"
+    },
+    {
+     "name": "David Benson",
+     "amount": 750.0,
+     "note": "2026 $750"
+    },
+    {
+     "name": "Douglas Fiefia",
+     "amount": 750.0,
+     "note": "2026 $750"
+    },
+    {
+     "name": "Kera Birkeland",
+     "amount": 742.45,
+     "note": "2021 $242.45; 2023 $200; 2024 $300"
+    },
+    {
+     "name": "Brian Zehnder",
+     "amount": 727.95,
+     "note": "2018 $727.95"
+    },
+    {
+     "name": "Tim Quinn",
+     "amount": 550.0,
+     "note": "2018 $550"
+    },
+    {
+     "name": "Stephen Handy",
+     "amount": 550.0,
+     "note": "2018 $300; 2021 $250"
+    },
+    {
+     "name": "Adam Robertson",
+     "amount": 550.0,
+     "note": "2020 $300; 2021 $250"
+    },
+    {
+     "name": "Steve Waldrip",
+     "amount": 550.0,
+     "note": "2020 $300; 2021 $250"
+    },
+    {
+     "name": "Tiara Auxier",
+     "amount": 520.51,
+     "note": "2026 $520.51"
+    },
+    {
+     "name": "Utah Values",
+     "amount": 500.0,
+     "note": "2018 $500"
+    },
+    {
+     "name": "Logan Wilde",
+     "amount": 500.0,
+     "note": "2018 $500"
+    },
+    {
+     "name": "Val Potter",
+     "amount": 500.0,
+     "note": "2020 $500"
+    },
+    {
+     "name": "Brian King",
+     "amount": 500.0,
+     "note": "2021 $500"
+    },
+    {
+     "name": "Stephanie Gricius",
+     "amount": 500.0,
+     "note": "2023 $500"
+    },
+    {
+     "name": "Angela Romero",
+     "amount": 500.0,
+     "note": "2024 $500"
+    },
+    {
+     "name": "Logan Monson",
+     "amount": 500.0,
+     "note": "2026 $500"
+    },
+    {
+     "name": "Matt MacPherson",
+     "amount": 400.0,
+     "note": "2023 $200; 2025 $200"
+    },
+    {
+     "name": "LaVar Christensen",
+     "amount": 300.0,
+     "note": "2018 $300"
+    },
+    {
+     "name": "David Sundwall",
+     "amount": 300.0,
+     "note": "2018 $300"
+    },
+    {
+     "name": "Marc Roberts",
+     "amount": 300.0,
+     "note": "2020 $300"
+    },
+    {
+     "name": "Sue Duckworth",
+     "amount": 300.0,
+     "note": "2020 $300"
+    },
+    {
+     "name": "Derek Kitchen",
+     "amount": 300.0,
+     "note": "2020 $300"
+    },
+    {
+     "name": "Bradley Daw",
+     "amount": 300.0,
+     "note": "2020 $300"
+    },
+    {
+     "name": "Matthew Gwynn",
+     "amount": 300.0,
+     "note": "2021 $300"
+    },
+    {
+     "name": "Nelson Abbott",
+     "amount": 300.0,
+     "note": "2021 $300"
+    },
+    {
+     "name": "Colin Jack",
+     "amount": 300.0,
+     "note": "2024 $300"
+    },
+    {
+     "name": "Doug Owens",
+     "amount": 259.92,
+     "note": "2021 $259.92"
+    },
+    {
+     "name": "Raymond Ward",
+     "amount": 250.0,
+     "note": "2021 $250"
+    },
+    {
+     "name": "Suzanne Harrison",
+     "amount": 250.0,
+     "note": "2021 $250"
+    },
+    {
+     "name": "Clare Collard",
+     "amount": 250.0,
+     "note": "2021 $250"
+    },
+    {
+     "name": "Melissa Ballard",
+     "amount": 234.95,
+     "note": "2021 $234.95"
+    },
+    {
+     "name": "Dan Johnson",
+     "amount": 234.95,
+     "note": "2021 $234.95"
+    },
+    {
+     "name": "Rex Shipp",
+     "amount": 234.95,
+     "note": "2021 $234.95"
+    },
+    {
+     "name": "Lisa Bagley",
+     "amount": 200.0,
+     "note": "2020 $200"
+    },
+    {
+     "name": "Quinn Kotter",
+     "amount": 200.0,
+     "note": "2023 $200"
+    },
+    {
+     "name": "Thomas Peterson",
+     "amount": 200.0,
+     "note": "2023 $200"
+    },
+    {
+     "name": "Ariel Defay",
+     "amount": 200.0,
+     "note": "2023 $200"
+    },
+    {
+     "name": "Heidi Balderree",
+     "amount": 200.0,
+     "note": "2025 $200"
     }
    ],
    "fundedBy": [],
    "runBy": [],
-   "note": "EnergySolutions' largest single check was $50,000 to the House Republican Election Committee on 9/6/2024. Its checks to individual legislators were often larger than those of the other energy donors on this page.",
+   "note": "Corrected Dec. 22, 2026: this card said $270,168. That used $175,000 from a news report for 2022-2026 and left out small checks from 2018-2021. The new total adds up all 458 gifts in the state's records. The state's records list them under two spellings, \"Energy Solutions\" ($492,186.51) and \"EnergySolutions\" ($204,259.92), and searching one does not show the other. On 9/6/2024 the House and Senate Republican campaign committees each reported $50,000. Not counted: $13,667.61 to Sean Reyes on 4/2/2021 under the name \"Energy Solutions,\" because it lists a Las Vegas, Nevada, PO box instead of the company's Salt Lake City office.",
    "filedAs": [
-    "EnergySolutions"
+    "Energy Solutions",
+    "EnergySolutions",
+    "Energy Solutions #(check number)",
+    "Energy Solutions/ Jill Wadsworth",
+    "Jill Wadsworth for EnergySolutions"
    ],
    "sources": [
-    "disclosures.utah.gov contribution search, EnergySolutions, report years 2018-2026"
+    "disclosures.utah.gov Advanced Search, Contributions, 'Energy Solutions' and 'EnergySolutions', report years 2018-2026, every results page, Dec. 22, 2026"
    ]
   },
   {
