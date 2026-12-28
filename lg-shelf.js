@@ -141,6 +141,11 @@ var HBX = {
       "callNumber": "LG 200.09",
       "slug": "health-care",
       "name": "Case 21: Health Care Money"
+    },
+    {
+      "callNumber": "LG 200.10",
+      "slug": "officials-pay",
+      "name": "Case 23: Who Pays Them? What Top Officials Make"
     }
   ],
   "shelves": {
