@@ -93,6 +93,11 @@ var HBX = {
       "name": "Case 20 (easy version): Before the Ballot"
     },
     {
+      "callNumber": "LG 100.16",
+      "slug": "consultants-hooper-crossing",
+      "name": "Case 22: Four Firms, Many Governments"
+    },
+    {
       "callNumber": "LG 200.01",
       "slug": "biggest-donors-flip",
       "name": "Case 06: The Biggest Donors, So Far"

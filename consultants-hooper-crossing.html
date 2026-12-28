@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Four Firms, Many Governments: Who Does the Studies and Plans? | The Ledger | The Weber County Hive</title>
+<meta name="description" content="Four companies worked on the Hooper Crossing project. What Utah governments have paid them, what they were hired to do, and a timeline, from public records.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0f1b2d;
+    --ink-soft:#3E4A5E;
+    --paper:#f3f6fa;
+    --panel:#FFFFFF;
+    --line:#dde3ea;
+    --verified:#0f766e;
+    --verified-bg:#e6f4f1;
+    --lead:#1d5fbf;
+    --lead-bg:#eef4fb;
+    --flag:#b3261e;
+    --flag-bg:#fbe3df;
+    --display: "Newsreader", serif;
+    --body: "Inter", sans-serif;
+    --mono: "IBM Plex Mono", monospace;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);-webkit-font-smoothing:antialiased}
+  ::selection{background:var(--lead-bg)}
+
+  a{color:inherit}
+
+  /* ===== Masthead ===== */
+  header.mast{
+    background:var(--ink);color:#EDEFEA;padding:44px 5vw 30px;
+    border-bottom:3px solid var(--lead);
+  }
+  .eyebrow{
+    font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+    color:#B9C2CE;display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-bottom:14px;
+  }
+  .eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--lead);display:inline-block}
+  h1.title{
+    font-family:var(--display);font-weight:500;font-style:italic;
+    font-size:clamp(30px,4.2vw,52px);line-height:1.05;margin:0 0 10px;color:#fff;
+    max-width:16ch;
+  }
+  .dek{
+    font-size:15px;color:#C7CEDA;max-width:62ch;line-height:1.55;margin:0;
+  }
+  .dek b{color:#fff;font-weight:600}
+
+  /* ===== Layout scaffolding ===== */
+  .wrap{padding:34px 5vw 80px;max-width:1400px;margin:0 auto}
+  section{margin-bottom:46px}
+  .section-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:14px;flex-wrap:wrap}
+  h2.sec{
+    font-family:var(--display);font-style:italic;font-weight:500;font-size:24px;margin:0;
+    display:flex;align-items:baseline;gap:10px;
+  }
+  h2.sec .no{font-family:var(--mono);font-style:normal;font-size:12px;color:var(--ink-soft);border:1px solid var(--line);padding:2px 7px;border-radius:3px}
+  p.lede{color:var(--ink-soft);font-size:14px;max-width:70ch;line-height:1.6;margin:6px 0 0}
+
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:2px}
+
+  /* ===== KPI ledger strip ===== */
+  .kpi-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+  .kpi{background:var(--panel);padding:20px 22px}
+  .kpi .label{font-family:var(--mono);font-size:10.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-soft)}
+  .kpi .val{font-family:var(--mono);font-weight:600;font-size:27px;margin-top:6px;color:var(--ink)}
+  .kpi .val.flag{color:var(--flag)}
+  .kpi .sub{font-size:11.5px;color:var(--ink-soft);margin-top:4px}
+
+  .caution{
+    background:var(--lead-bg);border-left:3px solid var(--lead);padding:14px 18px;
+    font-size:13px;line-height:1.6;color:#5C4213;margin-top:18px;
+  }
+  .caution b{color:#40300D}
+
+  /* ===== Sankey hero ===== */
+  .sankey-panel{padding:6px 10px 10px;overflow-x:auto}
+  #sankey{width:100%;min-width:980px;height:820px}
+  .sankey-controls{display:flex;gap:10px;flex-wrap:wrap;padding:14px 18px 4px;font-family:var(--mono);font-size:12px}
+  .sankey-controls button{
+    font-family:var(--mono);font-size:11.5px;letter-spacing:.02em;
+    background:var(--panel);border:1px solid var(--line);color:var(--ink-soft);
+    padding:6px 12px;border-radius:3px;cursor:pointer;transition:.15s;
+  }
+  .sankey-controls button:hover{border-color:var(--ink-soft);color:var(--ink)}
+  .sankey-controls button.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+
+  .who-runs{padding:18px 22px;margin-top:18px}
+  .who-runs-title{font-family:var(--display);font-style:italic;font-weight:500;font-size:19px;margin-bottom:2px}
+  .who-runs-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line)}
+  .who-runs-card{background:var(--panel);padding:14px 16px}
+  .wr-pac{font-family:var(--mono);font-size:11.5px;font-weight:600;text-transform:uppercase;letter-spacing:.03em;color:var(--lead);margin-bottom:6px}
+  .wr-officers{font-size:13px;line-height:1.55;color:var(--ink)}
+  .wr-officers.wr-unconfirmed{color:var(--ink-soft);font-style:italic}
+  @media (max-width:700px){.who-runs-grid{grid-template-columns:1fr}}
+
+  /* ===== two-col bars ===== */
+  .cols2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .barpanel{padding:16px 18px 8px;overflow-x:auto}
+  .barpanel h3{font-family:var(--body);font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.04em;margin:0 0 4px;color:var(--ink-soft)}
+  .barplot{height:420px;min-width:540px}
+
+  @media (max-width:860px){
+    .cols2{grid-template-columns:1fr}
+    .kpi-row{grid-template-columns:1fr 1fr}
+  }
+
+  /* ===== chains ledger ===== */
+  .filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px;align-items:center}
+  .filters input[type=search]{
+    font-family:var(--mono);font-size:12.5px;padding:8px 12px;border:1px solid var(--line);
+    border-radius:3px;background:var(--panel);width:240px;color:var(--ink);
+  }
+  .filters select{
+    font-family:var(--mono);font-size:12.5px;padding:8px 10px;border:1px solid var(--line);
+    border-radius:3px;background:var(--panel);color:var(--ink);
+  }
+  .filters .count{font-family:var(--mono);font-size:11.5px;color:var(--ink-soft);margin-left:auto}
+
+  table.ledger{width:100%;min-width:760px;border-collapse:collapse;font-size:13px}
+  table.ledger thead th{
+    text-align:left;font-family:var(--mono);font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;
+    color:var(--ink-soft);border-bottom:2px solid var(--ink);padding:10px 12px;background:var(--panel);
+    position:sticky;top:0;
+  }
+  table.ledger td{padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  table.ledger tbody tr:hover{background:#FAFAF7}
+  .amt{font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+  .arrow{color:var(--ink-soft);padding:0 4px;font-family:var(--mono)}
+  .stamp{
+    display:inline-block;font-family:var(--mono);font-size:10px;font-weight:600;letter-spacing:.05em;
+    text-transform:uppercase;padding:3px 8px;border-radius:2px;border:1px solid var(--lead);
+    color:var(--lead);background:var(--lead-bg);white-space:nowrap;
+  }
+  .table-scroll{max-height:640px;overflow:auto;border:1px solid var(--line)}
+  table.ledger thead{background:var(--panel)}
+
+  /* ===== energy overlap ===== */
+  #energybar{height:520px}
+  .tier5{background:#e6f4f1}
+  .tier4{background:#e6f4f1}
+  .tier3{background:#eef4fb}
+  .tier2{background:#CFE2F3}
+  table.ledger td.tiercell{font-family:var(--mono);text-align:right}
+  .tier-header{font-family:var(--mono);font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-soft);background:#ECEDE8;padding:8px 12px;border-bottom:2px solid var(--ink)}
+  .recipient-name{cursor:pointer;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px;color:var(--ink)}
+  .recipient-name:hover{color:var(--lead)}
+  .company-detail-row td{padding:0;border-bottom:1px solid var(--line)}
+  .company-detail{display:none;padding:12px 16px;background:#FBFAF7}
+  .company-detail.open{display:block}
+  .company-pill{display:inline-flex;align-items:center;gap:6px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:5px 12px;margin:3px 6px 3px 0;font-family:var(--mono);font-size:12px}
+  .company-pill b{color:var(--verified)}
+  .expand-arrow{display:inline-block;transition:transform .15s;font-size:10px;margin-left:6px;color:var(--ink-soft)}
+  .expand-arrow.open{transform:rotate(90deg)}
+
+  footer{
+    border-top:1px solid var(--line);padding:26px 5vw 60px;font-family:var(--mono);
+    font-size:11.5px;color:var(--ink-soft);max-width:1400px;margin:0 auto;
+  }
+  footer a{text-decoration:underline}
+  .cbar{display:grid;grid-template-columns:minmax(150px,34%) 1fr auto;gap:10px;align-items:center;margin:8px 0;font-size:15px}
+  .cbar-t{background:#EEF0EA;border-radius:3px;height:18px}
+  .cbar-f{height:18px;border-radius:3px;background:#1d5fbf}
+  .cbar-v{font-family:var(--mono);font-size:14px;white-space:nowrap}
+  .flow{display:grid;grid-template-columns:1fr 70px 1fr 70px 1.2fr;align-items:center;gap:0;padding:26px 22px}
+  .fbox{border:2px solid var(--ink);border-radius:6px;padding:16px 18px;background:#fff;font-size:17px;line-height:1.45}
+  .fbox b{display:block;font-size:19px;margin-bottom:4px}
+  .fbox .amt{font-size:17px;color:#1d5fbf;font-weight:600}
+  .farrow{text-align:center;font-size:34px;color:#1d5fbf}
+  .fstack{display:grid;gap:10px}
+  .fstack .fbox{font-size:16px;padding:12px 14px}
+  .ret{color:var(--verified);font-weight:600}
+  p.body{font-size:16px;line-height:1.7;max-width:72ch;margin:0 0 12px}
+  @media (max-width:860px){.flow{grid-template-columns:1fr}.farrow{transform:rotate(90deg);padding:4px 0}.cbar{grid-template-columns:1fr auto}.cbar-t{grid-column:1/-1}}
+
+  .search{font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:4px;width:100%;max-width:420px;margin:0 0 12px}
+  details.panel summary{font-size:16px}
+</style>
+<link rel="icon" type="image/png" href="hive-bee-mark.png">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&display=swap" rel="stylesheet">
+<style>
+.hb-bar{background:#0d0b0a;border-bottom:1px solid #3a2f1c;padding:10px 20px;}
+.hb-bar a{display:flex;align-items:center;gap:12px;max-width:1100px;margin:0 auto;text-decoration:none;}
+.hb-bar img{width:52px;height:52px;border-radius:4px;display:block;flex:none;}
+.hb-name{font-family:'Cinzel','Trajan Pro',Georgia,serif;color:#d4af37;font-size:16px;letter-spacing:.14em;text-transform:uppercase;line-height:1.2;display:block;}
+.hb-sub{font-family:Georgia,serif;font-style:italic;color:#b8956a;font-size:12.5px;letter-spacing:.02em;display:block;margin-top:2px;}
+.hb-foot{background:#0d0b0a;color:#b8956a;text-align:center;padding:26px 20px 30px;font-family:Georgia,serif;}
+.hb-foot img{width:52px;height:52px;display:block;margin:0 auto 10px;}
+.hb-foot .hb-name{font-size:14px;}
+.hb-foot .hb-tag{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:#8a7650;margin-top:8px;display:block;}
+@media(max-width:600px){.hb-bar{padding:8px 16px}.hb-bar img{width:38px;height:38px}.hb-name{font-size:13px}.hb-sub{font-size:11.5px}}
+.hbx-top{margin:0}
+.hb-bar{background:#0d0b0a;border-bottom:1px solid #3a2f1c;padding:10px 20px}
+.hb-bar a{display:flex;align-items:center;gap:12px;max-width:1100px;margin:0 auto;text-decoration:none}
+.hb-bar img{width:52px;height:52px;border-radius:4px;display:block;flex:none}
+.hb-name{font-family:'Cinzel','Trajan Pro',Georgia,serif;color:#d4af37;font-size:16px;letter-spacing:.14em;text-transform:uppercase;line-height:1.2;display:block}
+.hb-sub{font-family:Georgia,serif;font-style:italic;color:#b8956a;font-size:12.5px;display:block;margin-top:2px}
+.hb-line-top{font-family:Georgia,serif;color:#e8d9b5;font-size:12.5px;display:block;margin-top:3px;line-height:1.4}
+.hbx-slim{background:#0e2438;color:#dbe7f0;font:600 14px/1.4 Arial,sans-serif;padding:7px 20px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.hbx-slim a{color:#F3E3B3;text-decoration:underline}
+.hb-foot{background:#0d0b0a;color:#b8956a;text-align:center;padding:26px 20px 30px;font-family:Georgia,serif;line-height:1.5}
+.hb-foot img{width:52px;height:52px;display:block;margin:0 auto 10px}
+.hb-foot .hb-name,.hb-foot .hb-sub{display:block}
+.hb-foot .hb-tag{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:#8a7650;margin-top:8px;display:block}
+.hb-line{max-width:720px;margin:14px auto 0;color:#e8d9b5;font-size:15.5px;line-height:1.5}
+.hb-tips{margin:16px 0 4px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.hb-btn{display:inline-block;border:2px solid #d4af37;background:#d4af37;color:#0d0b0a!important;font:700 15px Georgia,serif;padding:10px 18px;border-radius:6px;text-decoration:none!important}
+.hb-btn2{background:transparent;color:#d4af37!important}
+.hb-small{font-size:12.5px;color:#8a7650;margin:6px 0 0}
+.hb-small a{color:#d4af37;text-decoration:underline}
+.hb-foot p{max-width:720px;margin-left:auto!important;margin-right:auto!important}
+.hbx-tools{max-width:980px;margin:14px auto 4px;padding:0 20px;display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start;font-family:Arial,sans-serif;position:relative;z-index:2}
+.hbx-tool{display:inline-block;font:700 15px Arial,sans-serif;color:#13233F!important;background:#fff;border:1px solid #c8cfd6;border-radius:6px;padding:9px 13px;text-decoration:none!important;cursor:pointer;line-height:1.2}
+.hbx-tool:hover{border-color:#13233F}.hbx-cnchip b{color:#1f5f9e;font-family:ui-monospace,Menlo,monospace}
+.hbx-jump{flex-basis:100%;order:5;border:1px solid #c8cfd6;border-radius:6px;background:#fff;color:#13233F}.hbx-jump summary{cursor:pointer;padding:9px 13px;font:700 15px Arial,sans-serif}
+.hbx-jump ol{margin:0;padding:4px 16px 12px 36px}.hbx-jump li{margin:6px 0;font-size:16.5px}.hbx-jump a{color:#13233F}
+.hbx-shelfwrap{background:#0e2438;color:#dbe7f0;padding:26px 20px 30px;font:16px/1.5 Arial,sans-serif;margin-top:48px;position:relative;z-index:1}
+.hbx-shelfwrap .in{max-width:900px;margin:0 auto}
+.hbx-shelf{border:2px dashed #9fd0ee;border-radius:10px;padding:16px 18px}
+.hbx-cn-big{font:600 17px ui-monospace,Menlo,monospace;margin-bottom:12px;color:#fff}.hbx-cn-big b{color:#9fd0ee}
+.hbx-nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.hbx-nav-btn{flex:1;min-width:220px;background:#12304a;border:1px solid #4d86ad;border-radius:8px;padding:12px 14px;color:#fff!important;text-decoration:none!important;font-size:16px}.hbx-nav-btn b{color:#9fd0ee;font-family:ui-monospace,Menlo,monospace}.hbx-off{opacity:.5}
+.hbx-list summary{cursor:pointer;font-weight:700;padding:6px 0}.hbx-list ol{list-style:none;margin:6px 0 0;padding:0}.hbx-list li{padding:6px 0;border-bottom:1px solid #2b4a63}.hbx-list a{color:#fff!important;text-decoration:none}
+.hbx-shelf-head{color:#9fd0ee;font:600 13px ui-monospace,Menlo,monospace;letter-spacing:.1em}.hbx-cn{font-family:ui-monospace,Menlo,monospace;color:#9fd0ee;margin-right:6px}
+.hbx-find{margin:14px 0 4px}.hbx-find label{display:block;font-weight:700;margin-bottom:6px}.hbx-find div{display:flex;gap:8px;flex-wrap:wrap}.hbx-find input{flex:1;min-width:0;width:100%;padding:12px 14px;font-size:17px;border:2px solid #4d86ad;border-radius:6px;color:#13233F;background:#fff}.hbx-find button{padding:12px 18px;font-size:16px;font-weight:700;background:#9fd0ee;color:#0e2438;border:0;border-radius:6px;cursor:pointer}
+.hbx-search{font-size:15px;margin-top:12px}.hbx-search a,.hbx-search b{color:#9fd0ee}
+.hbx-totop{display:none;position:fixed;right:16px;bottom:16px;z-index:50;background:#0e2438;color:#fff!important;border:2px solid #9fd0ee;border-radius:24px;padding:10px 16px;font:700 15px Arial,sans-serif;text-decoration:none!important;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.hbx-dates{font-family:ui-monospace,Menlo,monospace;font-size:13px}
+@media(max-width:600px){.hb-bar img{width:38px;height:38px}.hb-line-top{font-size:11.5px}}
+@media print{.hbx-tools,.hbx-totop{display:none}}
+/* Hive library standard (Nov. 2, 2026) */
+.hb-foot .hb-name{font-size:16px}
+.hb-foot .hb-sub{font-size:12.5px}
+.hbx-tools{margin-top:16px;margin-bottom:14px}
+.hbx-shelfwrap+.hb-foot{margin-top:0}
+.hbx-shelf details.hbx-list li,.hbx-shelf details.hbx-list p{font-size:16px!important}
+.hb-bar img[src="hive-bee.png"]{border-radius:50%}
+.hbx-pagedates,p.hive-updated{font-family:ui-monospace,Menlo,monospace!important;font-size:14px!important;letter-spacing:.02em;opacity:.95!important;margin:10px 0 0!important}
+.mast .hbx-pagedates,.header-inner .hbx-pagedates{color:inherit}
+header .header-inner .hbx-pagedates,header .header-inner .hive-updated,header.band .hive-updated,.header-band .hive-updated{color:#c9d3df!important}
+/* Larger reading text to match the other Hive repos (Nov. 2, 2026) */
+li a,td a,p a{overflow-wrap:anywhere}
+section p:not(.hive-updated):not(.pull-quote),section li,.wrap > p,.panel p,p.body,p.lede,.beat p,.profile-block p,.step p,.beginners p,p.intro,.callout,.caution,.caveat,.correction,.warn,.note,div.item,.pull{font-size:19px!important;line-height:1.6}
+.dek,p.dek,div.dek{font-size:20px!important;line-height:1.55}
+td,.panel,.wr-officers,.pk-desc,.ir-desc,.pac-key-note,p.note,p.basis,p.gaps,p.filed,p.nobars,.flow-note,.person-note,.recipient-note,.flip-face p,.flip-card-back p,.cast-card p,.flip-back,.source-list li,.full-sources-body p,.person-connections li,.card ul li,p.summary,.card .dek,.diagram-note,.cast-sub,.section-sub,.profiles-sub,.runners,footer p,footer li{font-size:17px!important;line-height:1.55}
+.kicker,.eyebrow,.tier-label,.donor-total,.person-role,.sub,.label,div.l,.tile-runby,.flow-source,.chain-arrow,.wr-pac,.hint,.pr,.flag:not(.val){font-size:15px!important}
+.wrap ul li{font-size:18px!important;line-height:1.55}
+.gs-sub,.pac-key-head p,.cbar-l{font-size:17px!important;line-height:1.55}
+.yearly .card h3{font-size:20px!important}
+caption.small,caption.small a{font-size:16px!important}
+.diagram-caption,.correction .tag{font-size:14px!important}
+.glossary-item .full,.glossary-item{font-size:17px!important;line-height:1.5}
+.person-details summary{font-size:15px!important}
+.person-name{font-size:19px!important}.person-role{font-size:16px!important}
+@media(max-width:700px){.diagram-box,.mermaid{overflow-x:auto;max-width:100%}.wrap table,section table,.panel table{display:block;overflow-x:auto;max-width:100%}section svg,.panel svg{max-width:100%;height:auto}}
+</style>
+<link rel="stylesheet" href="hive-look.css">
+<link rel="canonical" href="https://weber-county-hive.github.io/-weber-county-hive-ledger/consultants-hooper-crossing.html">
+<meta property="og:title" content="Four Firms, Many Governments"><meta property="og:description" content="Four companies worked on the Hooper Crossing project. What Utah governments have paid them, what they were hired to do, and a timeline, from public records."><meta property="og:url" content="https://weber-county-hive.github.io/-weber-county-hive-ledger/consultants-hooper-crossing.html">
+<style>
+.wrap p.body,.wrap li,.dek{font-size:19px!important;line-height:1.6}
+.fc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,430px),1fr));gap:16px}
+.fc>div{background:#fff;border:1px solid var(--line);border-top:6px solid #1d5fbf;padding:16px 20px}
+.fc h3{font-size:23px;margin:0 0 4px}.fc p{font-size:18px;line-height:1.5;margin:8px 0}.fc .big{font:700 25px Inter,Arial,sans-serif;color:#1d5fbf;margin:8px 0 0}
+table.ledger.cx{min-width:0;font-size:17px}table.ledger.cx th{font-size:14px!important;text-align:left;padding:10px 12px}table.ledger.cx td{font-size:17px;line-height:1.45}
+.cx-w{border:1px solid var(--line);background:#fff;margin:10px 0 22px;overflow-x:auto}
+.cx-w h3{margin:0;padding:14px 16px;font-size:21px;background:#eaf0f9;border-bottom:1px solid var(--line)}
+.tlx{list-style:none;margin:0 0 0 8px;padding:0;border-left:5px solid #1d5fbf}.tlx li{padding:4px 0 16px 22px;position:relative}
+.tlx li:before{content:"";position:absolute;left:-12px;top:11px;width:14px;height:14px;border-radius:50%;background:#1d5fbf;border:3px solid #fff}.tlx b.d{display:block;font-family:Inter,Arial,sans-serif}
+.tlx .f{display:inline-block;font:700 14px Inter,Arial,sans-serif;color:#fff;background:#0f1b2d;border-radius:4px;padding:2px 8px;margin-right:6px}
+.jumpx{background:#0f1b2d;color:#fff;border-radius:8px;margin:18px 0}.jumpx summary{cursor:pointer;padding:13px 16px;font:700 18px Inter,Arial,sans-serif}.jumpx div{background:#fff;border:1px solid var(--line);padding:12px 16px}.jumpx a{display:inline-block;margin:6px 16px 6px 0;font-size:18px}
+.cbar{font-size:18px!important}.cbar-l{font-size:18px!important}.cbar-v{font-size:17px!important}.cap{font-size:17px;color:var(--ink-soft);margin:8px 0 22px}
+section{margin-top:34px}.wrap ul.pl{padding-left:24px}
+@media(max-width:640px){table.ledger.cx thead{display:none}table.ledger.cx,table.ledger.cx tbody,table.ledger.cx tr,table.ledger.cx td{display:block;width:100%;box-sizing:border-box}table.ledger.cx tr{border-bottom:2px solid #c8d3e2;padding:8px 0}table.ledger.cx td{border:0;padding:4px 14px}table.ledger.cx td:before{content:attr(data-l)": ";font-weight:700}.cbar{grid-template-columns:1fr auto!important}.cbar-t{grid-column:1/-1;grid-row:2}}
+</style>
+</head>
+<body>
+<div class="hbx-top"><div class="hb-bar"><a href="https://webercountyhive.substack.com/" target="_blank" rel="noopener"><img src="hive-bee-mark.png" alt="Weber County Hive bee mark"><span><span class="hb-name">Weber County Hive</span><span class="hb-sub">Utah Hive Politics</span></span></a></div>
+<div class="hbx-slim"><span>The Ledger · LG 100.16</span><span><a href="index.html">← The Ledger home</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/">← Hive library (every repo)</a></span></div></div>
+
+<header class="mast"><div class="eyebrow"><span class="dot"></span>MONEY FLOW LEDGER · CASE 22</div><h1 class="title">Four Firms, Many Governments</h1><p class="dek">Before a city shares its tax growth, somebody writes the study. Here is who did that work at Hooper Crossing, which other Utah governments have paid them, and for what.</p><p class="hbx-pagedates">Posted Dec. 28, 2026 · Payment records searched Dec. 28, 2026</p></header>
+<div class="wrap">
+<details class="jumpx"><summary>☰ Jump to a section (tap to open)</summary><div><a href="#short">1. The short version</a><a href="#who">2. Who they are</a><a href="#paid">3. What governments paid them</a><a href="#projects">4. The projects</a><a href="#time">5. Timeline</a><a href="#overlap">6. Where they overlap</a><a href="#views">7. Three ways to see it</a><a href="#unknown">8. What we don't know yet</a><a href="#ask">9. Questions to ask</a><a href="#words">10. Words to know</a><a href="#sources">11. Sources</a></div></details><section id="short"><div class="section-head"><h2 class="sec"><span class="no">01</span>The short version</h2></div><div class="panel" style="padding:20px 24px"><ul class="pl">
+<li>Three firms worked on Hooper Crossing. A fourth, Galloway, bought one of them. All four have been paid by other Utah governments.</li>
+<li>LRB has been paid by about 168 public bodies. AWA's biggest public client was MIDA, at $946,536.</li>
+<li>The head of EFG, which wrote Hooper's 2026 plan, spent about 12 years at the firm that wrote its 2025 study.</li>
+<li><b>Being hired often isn't wrongdoing.</b> These records show who was paid. They don't show that anyone was favored.</li></ul></div></section>
+<section id="who"><div class="section-head"><h2 class="sec"><span class="no">02</span>Who they are</h2></div><div class="fc">
+<div><h3>LRB Public Finance Advisors</h3><p class="big">about $20.7 million</p><p>2009 to 2027, about 168 public bodies</p><p><b>What it does:</b> financial studies, impact fee plans, tax area plans and bond advice.</p><p><b>Who runs it:</b> Jason Burningham, listed as principal and owner.</p><p><b>Earlier name:</b> Lewis Young Robertson &amp; Burningham.</p><p><b>At Hooper Crossing:</b> wrote the 2025 study.</p></div>
+<div><h3>EFG Consulting</h3><p class="big">about $2 million</p><p>2017 to 2026, about 40 public bodies</p><p><b>What it does:</b> tax area plans, economic development and bond advice.</p><p><b>Who runs it:</b> Cody Deeter, CEO and president.</p><p><b>Full name:</b> Energy Finance &amp; Government Consulting.</p><p><b>At Hooper Crossing:</b> wrote the 2026 draft plan.</p></div>
+<div><h3>AWA</h3><p class="big">about $1.5 million</p><p>2013 to 2026, 23 public bodies</p><p><b>What it does:</b> civil engineering, land surveys and site plans.</p><p><b>Who runs it:</b> Bret Wahlen, president.</p><p><b>Full name:</b> Anderson Wahlen &amp; Associates.</p><p><b>At Hooper Crossing:</b> prepared the application summary.</p></div>
+<div><h3>Galloway &amp; Company</h3><p class="big">about $13.6 million</p><p>2015 to 2027, 50 public bodies</p><p><b>What it does:</b> architecture and engineering. Based in Denver.</p><p><b>Tie to Hooper Crossing:</b> bought AWA on July 1, 2026. We found no Galloway payment from Hooper.</p></div></div>
+<p class="cap">Totals are from <a href="https://old.transparent.utah.gov/vendet.php">Transparent Utah</a>, searched by company name on Dec. 28, 2026. They are rounded because spellings vary and the same payment can appear twice.</p></section>
+<section id="paid"><div class="section-head"><h2 class="sec"><span class="no">03</span>What governments paid them</h2></div><h3>A major public client of each firm</h3><div class="panel" style="padding:18px 22px"><div class="cbar"><div class="cbar-l">Galloway: St. George City</div><div class="cbar-t"><div class="cbar-f" style="width:100.0%"></div></div><div class="cbar-v">$3,321,683</div></div><div class="cbar"><div class="cbar-l">LRB: MIDA</div><div class="cbar-t"><div class="cbar-f" style="width:28.6%"></div></div><div class="cbar-v">$948,350</div></div><div class="cbar"><div class="cbar-l">AWA: MIDA</div><div class="cbar-t"><div class="cbar-f" style="width:28.5%"></div></div><div class="cbar-v">$946,536</div></div><div class="cbar"><div class="cbar-l">EFG: Resort Core district</div><div class="cbar-t"><div class="cbar-f" style="width:23.9%"></div></div><div class="cbar-v">$792,435</div></div></div><p class="cap">LRB's largest client overall is Nebo School District, $1,184,693. This chart uses MIDA, its fourth largest, because two of the firms worked there. Next: what governments in Weber County paid LRB.</p><h3>LRB: payments from Weber County governments</h3><div class="panel" style="padding:18px 22px"><div class="cbar"><div class="cbar-l">Ogden City</div><div class="cbar-t"><div class="cbar-f" style="width:100.0%"></div></div><div class="cbar-v">$595,756</div></div><div class="cbar"><div class="cbar-l">Ogden School District</div><div class="cbar-t"><div class="cbar-f" style="width:20.6%"></div></div><div class="cbar-v">$122,627</div></div><div class="cbar"><div class="cbar-l">West Haven City</div><div class="cbar-t"><div class="cbar-f" style="width:16.9%"></div></div><div class="cbar-v">$100,400</div></div><div class="cbar"><div class="cbar-l">South Ogden City</div><div class="cbar-t"><div class="cbar-f" style="width:14.3%"></div></div><div class="cbar-v">$85,080</div></div><div class="cbar"><div class="cbar-l">Riverdale City</div><div class="cbar-t"><div class="cbar-f" style="width:14.1%"></div></div><div class="cbar-v">$84,100</div></div><div class="cbar"><div class="cbar-l">Roy City</div><div class="cbar-t"><div class="cbar-f" style="width:9.0%"></div></div><div class="cbar-v">$53,875</div></div><div class="cbar"><div class="cbar-l">Wolf Creek Water and Sewer</div><div class="cbar-t"><div class="cbar-f" style="width:8.4%"></div></div><div class="cbar-v">$49,900</div></div><div class="cbar"><div class="cbar-l">Weber Fire District</div><div class="cbar-t"><div class="cbar-f" style="width:5.9%"></div></div><div class="cbar-v">$35,090</div></div><div class="cbar"><div class="cbar-l">Bona Vista Water</div><div class="cbar-t"><div class="cbar-f" style="width:4.1%"></div></div><div class="cbar-v">$24,450</div></div><div class="cbar"><div class="cbar-l">Weber County</div><div class="cbar-t"><div class="cbar-f" style="width:2.7%"></div></div><div class="cbar-v">$16,270</div></div><div class="cbar"><div class="cbar-l">Weber Area Dispatch 911</div><div class="cbar-t"><div class="cbar-f" style="width:2.5%"></div></div><div class="cbar-v">$14,670</div></div><div class="cbar"><div class="cbar-l">Hooper City</div><div class="cbar-t"><div class="cbar-f" style="width:2.2%"></div></div><div class="cbar-v">$13,260</div></div></div><p class="cap">All years listed, 2014 to 2027. Not every small client is shown. Next: what the work was.</p></section>
+<section id="projects"><div class="section-head"><h2 class="sec"><span class="no">04</span>The projects</h2></div><p class="body">Amounts are everything the government paid the firm in those years, not the cost of one project.</p><div class="cx-w"><h3>AWA (Anderson Wahlen &amp; Associates), now part of Galloway</h3><table class="ledger cx"><thead><tr><th>Government</th><th>What the record says</th><th>Year</th><th>Paid</th></tr></thead><tbody><tr><td data-l="Government">MIDA, the state's military development authority</td><td data-l="What the record says">April 2018 agenda: project management for the Jordanelle Parkway and future projects. March 2019 minutes call AWA's Bret Wahlen "MIDA City Engineer." <a href="https://www.utah.gov/pmn/sitemap/notice/457607.html">Agenda</a> · <a href="https://www.utah.gov/pmn/files/505703.pdf">Minutes</a></td><td data-l="Year">2018 to 2025</td><td data-l="Paid">$946,536</td></tr><tr><td data-l="Government">Riverdale City</td><td data-l="What the record says">Payment records only. We haven't read the contracts yet.</td><td data-l="Year">2018 to 2026</td><td data-l="Paid">$117,789</td></tr><tr><td data-l="Government">Black Desert Public Infrastructure District (Ivins)</td><td data-l="What the record says">Payment records only. We haven't read the contracts yet.</td><td data-l="Year">2025 to 2026</td><td data-l="Paid">$83,778</td></tr><tr><td data-l="Government">Northpoint Infrastructure Financing District (Salt Lake City)</td><td data-l="What the record says">Lift station design. <a href="https://www.utah.gov/pmn/files/1472949.pdf#page=25">District packet, PDF p. 25</a></td><td data-l="Year">2026</td><td data-l="Paid">$24,756</td></tr><tr><td data-l="Government">Hooper City</td><td data-l="What the record says">Prepared the Hooper Crossing application summary, with Stuart Adams listed as applicant. <a href="https://www.utah.gov/pmn/files/1489549.pdf#page=15">City packet, PDF p. 15</a></td><td data-l="Year">2026</td><td data-l="Paid">No city payment found</td></tr></tbody></table></div><div class="cx-w"><h3>LRB Public Finance Advisors, earlier Lewis Young Robertson &amp; Burningham</h3><table class="ledger cx"><thead><tr><th>Government</th><th>What the record says</th><th>Year</th><th>Paid</th></tr></thead><tbody><tr><td data-l="Government">MIDA</td><td data-l="What the record says">Adviser on bond sales. <a href="https://emma.msrb.org/P21877572.pdf">Bond document, Dec. 2024</a></td><td data-l="Year">2014 to 2027</td><td data-l="Paid">$948,350</td></tr><tr><td data-l="Government">Ogden City</td><td data-l="What the record says">Studied how much the city moves from water and sewer funds to its general fund, among other work. <a href="https://www.ogdencity.gov/DocumentCenter/View/29499/Ogden-Utility-Transfer-Analysis-Memo">Memo, 2024</a></td><td data-l="Year">2014 to 2027</td><td data-l="Paid">$595,756</td></tr><tr><td data-l="Government">Willard City</td><td data-l="What the record says">Economic development plan. <a href="https://www.utah.gov/pmn/files/1393305.pdf">Draft, Dec. 2025</a></td><td data-l="Year">2019 to 2027</td><td data-l="Paid">$174,793</td></tr><tr><td data-l="Government">Beaver County</td><td data-l="What the record says">Consulting on the Escalante Solar tax area and the plan for the Milford II solar tax area. <a href="https://www.beaver.utah.gov/AgendaCenter/ViewFile/Minutes/_08202024-670">Minutes</a> · <a href="https://www.utah.gov/pmn/files/1294363.pdf">Plan</a></td><td data-l="Year">2016 to 2026</td><td data-l="Paid">$142,100</td></tr><tr><td data-l="Government">West Haven City</td><td data-l="What the record says">Parks impact fee plan. <a href="https://cms3.revize.com/revize/cityofwesthaven/Documents/Government/City%20Council/Agendas%20And%20Minutes/2025/Packets/07-02-2025%20Amended.pdf">City packet, July 2, 2025</a></td><td data-l="Year">2016 to 2026</td><td data-l="Paid">$100,400</td></tr><tr><td data-l="Government">South Ogden City</td><td data-l="What the record says">Proposal to study a new fire district with Riverdale, Roy and Washington Terrace. <a href="https://cms7files.revize.com/southogdennew/document_center/Resolutions/2024/Resolution%2024-17%20-%20Agreement%20With%20Lewis,%20Robertson,%20Burningham%20for%20Fire%20Feasibility%20Study%20-%2004%20Jun%2024.pdf">Resolution 24-17</a></td><td data-l="Year">2017 to 2025</td><td data-l="Paid">$85,080</td></tr><tr><td data-l="Government">Weber Fire District</td><td data-l="What the record says">Fire impact fee plan. <a href="https://www.utah.gov/pmn/files/1322003.pdf">Plan, Sept. 2025</a></td><td data-l="Year">2019 to 2025</td><td data-l="Paid">$35,090</td></tr><tr><td data-l="Government">Hooper City</td><td data-l="What the record says">The Smith's study. The council picked LRB 5–0. <a href="https://weber-county-hive.github.io/developments/hooper-crossing.html#whostudied">The records</a></td><td data-l="Year">2025</td><td data-l="Paid">$13,260</td></tr></tbody></table></div><div class="cx-w"><h3>EFG Consulting (Energy Finance &amp; Government Consulting)</h3><table class="ledger cx"><thead><tr><th>Government</th><th>What the record says</th><th>Year</th><th>Paid</th></tr></thead><tbody><tr><td data-l="Government">Resort Core Public Infrastructure District No. 1 (Canyons Village, Summit County)</td><td data-l="What the record says">Municipal adviser, on the board's May 14, 2026 agenda. We haven't seen a record saying what the payment covered. <a href="https://www.utah.gov/pmn/sitemap/notice/1080227.html">Agenda</a></td><td data-l="Year">2026</td><td data-l="Paid">$792,435</td></tr><tr><td data-l="Government">Grand County</td><td data-l="What the record says">Payment records only. We haven't read the contracts yet.</td><td data-l="Year">2020 to 2026</td><td data-l="Paid">$145,375</td></tr><tr><td data-l="Government">South Salt Lake City</td><td data-l="What the record says">Payment records only. We haven't read the contracts yet.</td><td data-l="Year">2024 to 2026</td><td data-l="Paid">$131,796</td></tr><tr><td data-l="Government">Hooper City</td><td data-l="What the record says">Economic development policy, then the November 2026 draft plan for Hooper Crossing. <a href="https://www.utah.gov/pmn/files/1378107.pdf">Contract on the Jan. 22, 2026 agenda</a> · <a href="https://weber-county-hive.github.io/developments/hooper-crossing-draft-plan-2026-11.pdf">Draft plan</a></td><td data-l="Year">2023 and 2026</td><td data-l="Paid">$5,000</td></tr></tbody></table></div><div class="cx-w"><h3>Galloway &amp; Company, which bought AWA in July 2026</h3><table class="ledger cx"><thead><tr><th>Government</th><th>What the record says</th><th>Year</th><th>Paid</th></tr></thead><tbody><tr><td data-l="Government">St. George City</td><td data-l="What the record says">Payment records only. We haven't read the contracts yet.</td><td data-l="Year">2022 to 2027</td><td data-l="Paid">$3,321,683</td></tr><tr><td data-l="Government">Utah County</td><td data-l="What the record says">Payment records only. We haven't read the contracts yet.</td><td data-l="Year">2022 to 2026</td><td data-l="Paid">$1,707,571</td></tr><tr><td data-l="Government">Murray City</td><td data-l="What the record says">Payment records only. We haven't read the contracts yet.</td><td data-l="Year">2023 to 2027</td><td data-l="Paid">$956,701</td></tr><tr><td data-l="Government">Davis County</td><td data-l="What the record says">Payment records only. We haven't read the contracts yet.</td><td data-l="Year">2023 to 2026</td><td data-l="Paid">$947,447</td></tr><tr><td data-l="Government">Weber County School District</td><td data-l="What the record says">Payment records only. We haven't read the contracts yet.</td><td data-l="Year">2023</td><td data-l="Paid">$22,884</td></tr></tbody></table></div></section>
+<section id="time"><div class="section-head"><h2 class="sec"><span class="no">05</span>Timeline</h2></div><div class="panel" style="padding:20px 24px"><ul class="tlx"><li><b class="d">April 2005 to March 2017</b><span class="f">EFG</span>Cody Deeter is a vice president at Lewis Young Robertson &amp; Burningham, the firm now called LRB. <a href="https://www.utah.gov/pmn/files/1378107.pdf">City packet, his work history</a></li><li><b class="d">March 2017</b><span class="f">EFG</span>Deeter becomes CEO and president of EFG. <a href="https://www.utah.gov/pmn/files/1378107.pdf">City packet</a></li><li><b class="d">April 12, 2018</b><span class="f">AWA</span>MIDA's board has an agreement with AWA on its agenda. <a href="https://www.utah.gov/pmn/sitemap/notice/457607.html">Agenda</a></li><li><b class="d">Sept. 21, 2018</b><span class="f">AWA</span>Date of AWA's project management contract, as listed in MIDA's 2020 audit. <a href="https://www.utah.gov/pmn/files/672109.pdf#page=31">Audit, PDF p. 31</a></li><li><b class="d">Aug. 20, 2024</b><span class="f">LRB</span>Beaver County discusses a renewed agreement with LRB for a solar tax area. <a href="https://www.beaver.utah.gov/AgendaCenter/ViewFile/Minutes/_08202024-670">Minutes</a></li><li><b class="d">Sept. 19, 2024</b><span class="f">LRB</span>Hooper picks LRB for the Smith's study, 5–0. <a href="https://weber-county-hive.github.io/developments/hooper-crossing.html#whostudied">The records</a></li><li><b class="d">December 2024</b><span class="f">LRB</span>LRB is adviser on a MIDA district's bond sale. <a href="https://emma.msrb.org/P21877572.pdf">Bond document</a></li><li><b class="d">June 10, 2025</b><span class="f">LRB</span>Beaver County adopts the solar tax area plan LRB prepared. <a href="https://www.utah.gov/pmn/files/1294363.pdf">Plan</a></li><li><b class="d">September 2025</b><span class="f">LRB</span>Weber Fire District's fee plan, prepared by LRB, lists a new Hooper station for 2026 at $5,150,000. <a href="https://www.utah.gov/pmn/files/1322003.pdf#page=11">Plan, PDF p. 11</a></li><li><b class="d">Jan. 22, 2026</b><span class="f">EFG</span>Hooper's council has Deeter's contract on its agenda. <a href="https://www.utah.gov/pmn/files/1378107.pdf">Agenda</a></li><li><b class="d">May 14, 2026</b><span class="f">EFG</span>The Resort Core district has EFG on its agenda as municipal adviser. <a href="https://www.utah.gov/pmn/sitemap/notice/1080227.html">Agenda</a></li><li><b class="d">July 1, 2026</b><span class="f">AWA</span>Galloway, a Denver firm, buys AWA. <a href="https://gallowayus.com/news/galloway-completes-acquisition-of-anderson-wahlen-associates">Company announcement</a></li><li><b class="d">Sept. 17, 2026</b><span class="f">AWA</span>Hooper's council gets the Hooper Crossing application summary, prepared by AWA. <a href="https://www.utah.gov/pmn/files/1489549.pdf#page=15">Packet, PDF p. 15</a></li><li><b class="d">November 2026</b><span class="f">EFG</span>EFG's draft plan for Hooper Crossing is dated. <a href="https://weber-county-hive.github.io/developments/hooper-crossing-draft-plan-2026-11.pdf">Draft plan</a></li><li><b class="d">Dec. 29, 2026</b><span class="f">Vote</span>The Weber County Commission has Hooper's tax agreement on its agenda. <a href="https://www.utah.gov/pmn/sitemap/notice/1132955.html">Agenda, item H5</a></li></ul></div></section>
+<section id="overlap"><div class="section-head"><h2 class="sec"><span class="no">06</span>Where they overlap</h2></div><div class="panel" style="padding:20px 24px"><ul class="pl">
+<li><b>Hooper Crossing:</b> LRB wrote the 2025 study, AWA prepared the application summary and EFG wrote the 2026 plan. <a href="https://weber-county-hive.github.io/developments/hooper-crossing.html">Our case file</a></li>
+<li><b>MIDA:</b> AWA and LRB both worked there. Senate President Stuart Adams, the Hooper Crossing applicant, sits on its board. So does Weber County Commissioner Gage Froerer. <a href="https://midaut.org/board-members">Board page</a></li>
+<li><b>Weber Fire District:</b> LRB's 2025 fee plan lists a new Hooper fire station at $5,150,000. LRB's 2025 Smith's study counted on $751,092 in tax growth from the same district. The newer request is $540,831. <a href="https://www.utah.gov/pmn/files/1322003.pdf#page=11">Fee plan</a> · <a href="https://www.utah.gov/pmn/files/1279071.pdf">Study</a> · <a href="https://www.utah.gov/pmn/files/1536219.pdf">Hearing notice</a></li>
+<li><b>Riverdale City:</b> paid AWA $117,789 and LRB $84,100.</li>
+<li><b>All four firms:</b> the State of Utah, South Salt Lake City and Tooele City have paid all four.</li></ul>
+<p class="body">Nothing in the records we read shows that the firms coordinated, or that anyone directed work to them.</p></div></section>
+<section id="views"><div class="section-head"><h2 class="sec"><span class="no">07</span>Three ways to see it</h2></div><div class="fc"><div><h3>How it could help the public</h3><p>Small cities may not have their own bond or tax experts. A firm that has done the work many times may do it faster and know the law.</p></div>
+<div><h3>How it could cost the public</h3><p>If the same few firms write most of the studies, a council may see fewer second opinions. A firm may also hope for more work from the same clients.</p></div>
+<div><h3>What isn't known yet</h3><p>How often these jobs went out to bid, and how often a study by one of these firms told a government not to go ahead.</p></div></div>
+<p class="cap">These are questions about how the system works, not findings about any of these firms.</p></section>
+<section id="unknown"><div class="section-head"><h2 class="sec"><span class="no">08</span>What we don't know yet</h2></div><div class="panel" style="padding:20px 24px"><ul class="pl">
+<li>How MIDA chose AWA in 2018, and how the board voted. The minutes are listed on the state's site, but the file didn't open. We asked MIDA for them on Dec. 28, 2026. <a href="https://weber-county-hive.github.io/Transparency/records-we-asked-for.html">Records we asked for</a></li>
+<li>What MIDA's $732,000 payment to LRB in 2025 covered. We asked for that too.</li>
+<li>What Ogden City's $200,835 payment to LRB in 2025 covered.</li>
+<li>What the Resort Core district's $792,435 payment to EFG covered.</li>
+<li>Which contracts were bid. We've read bids only for Hooper's 2024 study.</li></ul></div></section>
+<section id="ask"><div class="section-head"><h2 class="sec"><span class="no">09</span>Questions to ask</h2></div><div class="panel" style="padding:20px 24px"><ul class="pl">
+<li><b>Your city or district:</b> Did this contract go out to bid? How many firms answered?</li>
+<li><b>Your city or district:</b> Who pays for the study, the public or the developer?</li>
+<li><b>Your city or district:</b> Does the firm have other clients with a stake in the result, and did it tell you?</li>
+<li><b>MIDA:</b> How was AWA chosen in 2018?</li>
+<li><b>Weber Fire District:</b> LRB wrote your fee plan and Hooper's study. Did you know that when you were asked to share your tax growth?</li></ul></div></section>
+<section id="words"><div class="section-head"><h2 class="sec"><span class="no">10</span>Words to know</h2></div><div class="panel" style="padding:20px 24px"><ul class="pl">
+<li><b>Tax area (CRA):</b> a place where part of the new property tax goes to a project for a set number of years.</li>
+<li><b>Impact fee:</b> a fee on new building that helps pay for parks, roads or fire stations.</li>
+<li><b>Municipal adviser:</b> a firm that advises a government when it borrows money.</li>
+<li><b>Public infrastructure district (PID):</b> a small district that can borrow and tax to build roads and pipes for a development.</li></ul></div></section>
+<section id="sources"><div class="section-head"><h2 class="sec"><span class="no">11</span>Sources</h2></div><div class="panel" style="padding:20px 24px"><p class="body"><b>Payments:</b> <a href="https://old.transparent.utah.gov/vendet.php">Transparent Utah vendor payments</a>, every government and year listed, searched by company name Dec. 28, 2026. Each project and date above links to its own record.</p>
+<p class="body"><b>Who runs LRB:</b> <a href="https://lrbfinance.com/about-us/">LRB's about page</a>. <b>AWA's president:</b> <a href="https://coloradobiz.com/denver-based-galloway-acquires-utah-land-development-firm/">ColoradoBiz, July 22, 2026</a>.</p>
+<p class="body"><b>More from the Hive:</b> <a href="https://weber-county-hive.github.io/developments/hooper-crossing.html">Hooper Crossing</a> · <a href="https://weber-county-hive.github.io/Unelected-Power/who-decides-part-3-mida.html">Who Decides: MIDA</a> · <a href="https://weber-county-hive.github.io/PIDS-Utah/weber-pid-underwriters.html">The Middlemen: Who Profits From Utah's PID Boom</a> · <a href="https://webercountyhive.substack.com/p/the-14-million-assumption">LRB's Ogden Valley study</a></p></div></section>
+</div>
+<div class="hbx-shelfwrap"><div class="in"><div class="hbx-shelf" id="hbx-shelf"></div></div></div>
+<div class="hb-foot"><img src="hive-bee-mark.png" alt=""><span class="hb-name">Weber County Hive</span><span class="hb-sub">Utah Hive Politics</span><span class="hb-tag">Local roots &middot; Statewide reporting &middot; Public records &middot; You decide</span><p class="hb-line">The Weber County Hive and Utah Hive Politics: the people's publication. We investigate what's best for the public as a whole, not for any party or special interest group. We report public records. You decide.</p><p class="hb-follow"><b>Follow the Hive:</b> <a href="https://webercountyhive.substack.com/subscribe">Subscribe free on Substack</a> · <a href="https://www.youtube.com/@uthive">YouTube @uthive</a> · <a href="https://www.instagram.com/uthivepolitics/">Instagram @uthivepolitics</a> · <a href="https://www.facebook.com/1143312335530461">Facebook: Weber County Hive</a> · <a href="https://www.tiktok.com/@uthivepolitics">TikTok @uthivepolitics</a> · <a href="https://bsky.app/profile/webercountyhive.bsky.social">Bluesky</a></p><p class="hb-tips"><a class="hb-btn" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">Send a tip</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html">Tips we checked</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">See a mistake? Tell us</a></p><p class="hb-small">We never name tipsters. When we correct a page, the fix and its date are shown on the page.</p><p class="hb-small"><a href="index.html">The Ledger home</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/">Master Index (Hive library)</a> · <a href="https://webercountyhive.substack.com/">Read on Substack</a></p></div>
+<script src="lg-shelf.js?v=1"></script>
+
+<script data-goatcounter="https://weberhive.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body></html>
