@@ -1,6 +1,6 @@
 // Reagan Outdoor Advertising and 2026 Utah campaigns.
 // Source: disclosures.utah.gov Advanced Search, 2026 Contributions (contributor 'Reagan Outdoor', 'Regan', 'Reagan Inc', 'reagan outdoor') and 2026 Expenditures (payee 'Reagan'), read Nov. 17, 2026.
-// Gifts: 70 rows, $183,276. Payments filed to Reagan Outdoor Advertising / Reagan Signs: 36 rows, $93,725.73.
+// Gifts: 70 rows, $183,276. Checked again Dec. 29, 2026: same 70 rows, under eight versions of the name. Payments filed to Reagan Outdoor Advertising / Reagan Signs: 36 rows, $93,725.73.
 // Two more payments are filed to payee 'Reagan' only (confirmed:false, $1,990.10) and are NOT counted in the totals.
 // Gift type (cash or in-kind) from the INKIND column of the state's 2026 year files (PCC, PAC), downloaded Nov. 17, 2026.
 // Do not add gifts and payments together.

@@ -4,7 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Who Gets Paid to Sell You a Candidate | The Ledger</title>
-<meta name="description" content="Marketing money in Utah politics: Reagan Outdoor Advertising gave $183,276 to 2026 Utah campaigns and was paid $95,715.83 by them, plus Election Hive, Roost and Gathering Inc., from the state's own records.">
+<meta name="description" content="Marketing money in Utah politics: Reagan Outdoor Advertising gave $183,276 to 2026 Utah campaigns, and campaigns paid it $93,725.73. Plus public money and billboards, Election Hive, Roost and Gathering Inc., from public records.">
+<meta property="og:title" content="Who Gets Paid to Sell You a Candidate">
+<meta property="og:description" content="Marketing money in Utah politics: Reagan Outdoor Advertising gave $183,276 to 2026 Utah campaigns, and campaigns paid it $93,725.73. Plus public money and billboards, Election Hive, Roost and Gathering Inc., from public records.">
+<meta property="og:image" content="https://weber-county-hive.github.io/graphics/2026-11-marketing-in-politics-header.png">
+<meta property="og:url" content="https://weber-county-hive.github.io/-weber-county-hive-ledger/marketing-in-utah-politics.html">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="hive-bee.png">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Source+Sans+3:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="leaflet.css">
@@ -116,20 +121,53 @@ summary{font-weight:700;color:var(--felt);cursor:pointer;font-size:19px}
 .mermaid .edgeLabel,.mermaid .edgeLabel p,.mermaid .edgeLabel span{color:#0f1b2d!important;fill:#0f1b2d!important;background:#e8eef6!important;font-weight:600}
 @media(max-width:600px){.br{grid-template-columns:110px 1fr 86px;font-size:14px}.months{height:200px}}
 </style>
+<link rel="stylesheet" href="hive-look.css">
+<style>
+.jumpbar{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0}
+.jumpbar a{background:#14213D;color:#fff;text-decoration:none;font-weight:700;font-size:16px;padding:11px 14px;border-radius:6px}
+.jumpbar a.new{background:#D9B45A;color:#14213D}
+.upd{border:3px solid #A9822F;background:#FAF6EC;border-radius:10px;padding:18px 22px;margin:24px 0 0;font-size:19px}
+.upd h2{margin:0 0 10px;border:0;padding:0;font-size:27px}
+.upd ul{margin:0;padding-left:22px}.upd li{margin:0 0 11px}
+.st{display:inline-block;font-weight:700;font-size:15px;padding:4px 9px;border-radius:5px;white-space:nowrap}
+.st.paid{background:#14213D;color:#fff}.st.owed{background:#D9B45A;color:#14213D}.st.rep{background:#fff;color:#14213D;border:2px dashed #14213D}
+.pm{margin:14px 0 6px}.pm .row{margin:0 0 17px}.pm .lab{display:flex;justify-content:space-between;gap:12px;font-size:19px;font-weight:700;color:#14213D}
+.pm .lab span:last-child{white-space:nowrap}
+.pm .trk{height:30px;background:#eef1f5;border-radius:4px;overflow:hidden;margin-top:5px}
+.pm .f{height:100%;background:#14213D}.pm .f.owed{background:#D9B45A}
+.pm .f.rep{background:repeating-linear-gradient(45deg,#14213D 0 7px,#c9d1de 7px 14px)}
+.pm small{font-size:16px;color:#55606e;font-weight:400}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:16px 0}
+.three>div{border:2px solid #14213D;border-radius:10px;padding:16px 18px;background:#fff}
+.three h3{margin:0 0 8px;font-size:21px}
+main table td .st{margin:2px 0}
+@media(max-width:640px){.stack thead{display:none}.stack tr{display:block;padding:12px 8px;border-bottom:3px solid #14213D}.stack td{display:block;border:0;padding:3px 0;font-size:17px;text-align:left!important}.stack td:first-child{font-size:19px}.stack td.num{font-size:23px;font-weight:700}}
+</style>
 </head>
 <body>
-<div class="hb-bar"><a href="https://webercountyhive.substack.com/" target="_blank" rel="noopener"><img src="uhp-badge.png" alt="Utah Hive Politics logo"><span><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span><span class="hb-line-top">The people's publication. We investigate what's best for the public as a whole, not any party or special interest.</span></span></a></div>
-<div class="hbx-slim" style="background:#0e2438;color:#dbe7f0;font:600 14px/1.4 Arial,sans-serif;padding:7px 20px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap"><span>The Ledger · LG 100.10</span><span><a href="index.html" style="color:#F3E3B3">← The Ledger home</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/" style="color:#F3E3B3">← Hive library (every repo)</a></span></div>
+<div class="hbx-top"><div class="hb-bar"><a href="https://webercountyhive.substack.com/" target="_blank" rel="noopener"><img src="hive-bee-mark.png" alt="Weber County Hive bee mark"><span><span class="hb-name">Weber County Hive</span><span class="hb-sub">Utah Hive Politics</span></span></a></div>
+<div class="hbx-slim"><span>The Ledger · LG 100.10</span><span><a href="index.html">← The Ledger home</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/">← Hive library (every repo)</a></span></div></div>
 <header class="case"><div class="wrap">
 <p class="eyebrow">The Ledger · Case 18 · Marketing in Utah Politics</p>
 <h1>Who Gets Paid to Sell You a Candidate</h1>
 <p class="sub">Billboards, mailers, signs and the firms that run campaigns. One billboard company gave $183,276 to 2026 Utah campaigns, and campaigns paid it $93,725.73. Here is every line, from the state's own records.</p>
-<p class="dates">Posted Nov. 17, 2026 · Updated Dec. 26, 2026 · Figures as of Nov. 17, 2026</p>
+<p class="dates">Posted Nov. 17, 2026 · Updated Dec. 30, 2026 · Campaign figures as of Nov. 17, 2026, checked again Dec. 29 · Public money section added Dec. 29</p>
 </div></header>
 
 <main class="wrap">
 
 <div style="display:flex;flex-wrap:wrap;align-items:center;gap:12px;background:#eef4fb;border:2px dashed #1d5fbf;padding:14px 18px;margin:24px 0 0;border-radius:8px"><span>New to this? Start with the easy version: short, simple words, no tables.</span><a href="marketing-in-utah-politics-plain.html" style="display:inline-block;background:#0f1b2d;color:#fff;text-decoration:none;font-weight:700;padding:12px 18px;border-radius:6px">Read the easy version →</a></div>
+
+<nav class="jumpbar" aria-label="Jump to a section"><a class="new" href="#dec29">New Dec. 29</a><a href="#sec1">1. The company</a><a href="#sec2">2. Both lists</a><a class="new" href="#public">Public money</a><a href="#sec3">3. The rules</a><a href="#sec4">4. Mailers</a><a href="#sec5">5. Unsigned ads</a><a href="#sec6">6. The firms</a><a href="#views">Three ways to see it</a><a href="#grade">Grade</a><a href="#ask">Questions to ask</a></nav>
+
+<section class="upd" id="dec29"><h2>What's new, Dec. 29, 2026</h2>
+<ul>
+<li><b>The totals held up.</b> We matched all 70 gifts, $183,276, to the state's newest 2026 file. The 36 payments to Reagan still total $93,725.73, but one of them is still missing from that file: Jill Koford's $5,630 payment dated Oct. 26.</li>
+<li><b>Thirteen gifts, $64,300, aren't marked as filed yet.</b> That includes the $50,000 to Gov. Cox. Twelve of the 13 are listed under the Year End report, which candidates file by Jan. 10 (Utah Code <a href="https://le.utah.gov/xcode/Title20A/Chapter11/C20A-11-S203_2019051420190514.pdf">20A-11-203</a> and <a href="https://le.utah.gov/xcode/Title20A/Chapter11/C20A-11-S302_2019051420190514.pdf">20A-11-302</a>). A blank mark does not mean anyone filed late.</li>
+<li><b>One more possible gift.</b> Doug Fiefia's report lists $3,696 in donated goods or services from "ROA" on May 19. Reagan's legal name is R.O.A. General. The same report shows his campaign paid Reagan $3,696 on June 3. The filing says only "ROA," so we list it as unconfirmed and leave it out of the total.</li>
+<li><b>Correction: eight versions of the name, not five.</b> The year file also shows Reagan's gifts under "Inc.," "Operating Account" and "Operation." The gifts were already counted. Only our count of the names was short.</li>
+<li><b>New section: <a href="#public">public money and billboards</a>.</b> Governments pay Reagan too. Those payments are separate from campaign gifts, and nothing here shows that one led to the other.</li>
+</ul></section>
 
 <!-- WATCH AND SEE (added Dec. 21, 2026): videos and graphics for this story, from the Hive index. Closed until tapped. -->
 <div id="hive-media"></div><script src="https://weber-county-hive.github.io/-weber-county-hive-index/story-media-box.js?v=1"></script>
@@ -145,7 +183,7 @@ summary{font-weight:700;color:var(--felt);cursor:pointer;font-size:19px}
 <div class="tile"><b>$93,725.73</b><span>Campaigns and groups paid Reagan in 2026 (36 payments). Two more, $1,990.10, name only "Reagan" and are not counted.</span></div>
 <div class="tile"><b>$50,000</b><span>Largest single gift: Gov. Spencer Cox, Sept. 14, 2026</span></div>
 <div class="tile"><b>8</b><span>Campaigns on both lists: Reagan gave to them, and they paid Reagan (a ninth is unconfirmed)</span></div>
-<div class="tile"><b>5</b><span>Spellings Reagan's gifts are filed under (not counting capital letters)</span></div>
+<div class="tile"><b>8</b><span>Versions of Reagan's name its gifts are filed under (corrected Dec. 29; we first said 5)</span></div>
 <div class="tile"><b>$49,676</b><span>Of Reagan's gifts were donated space or advertising (14 gifts); $133,600 was cash</span></div>
 </div>
 
@@ -157,7 +195,7 @@ summary{font-weight:700;color:var(--felt);cursor:pointer;font-size:19px}
 <p>Behind this piece (estimate). Records read: the tip's two tables, six pages of 2026 state search results, campaign reports for Alvey, Adams, Waldrip, Gibson and Bolos, three federal and state laws, two bills and a hearing summary, the 2027 bill-request list, four business records, three lobbyist registrations and five news reports. Not used: Reagan Airport travel charges, the unrelated Utah Reagan Caucus, and people whose last name is Reagan.</p>
 </div>
 
-<h2>1. One company on both sides of the ledger</h2>
+<h2 id="sec1">1. One company on both sides of the ledger</h2>
 <p>Reagan Outdoor Advertising, at 1775 N. Warm Springs Road in Salt Lake City, shows up in 2026 campaign reports two ways: as a <b>donor</b> and as a <b>vendor</b>.</p>
 
 <h3>By month: what Reagan gave, and what it was paid</h3>
@@ -168,16 +206,16 @@ summary{font-weight:700;color:var(--felt);cursor:pointer;font-size:19px}
 
 <h3>Who Reagan gave the most to</h3>
 <div class="bars" id="topgifts"></div>
-<p class="note">Most legislators on the list received $700 to $1,500. Besides "Reagan Outdoor Advertising," gifts are filed under four other spellings: "Regan Outdoor Advertising," "Reagan Inc," "Reagan Outdoor" and "Reagan Outdoor Adertising."</p>
+<p class="note">Most legislators on the list received $700 to $1,500. Besides "Reagan Outdoor Advertising," gifts are filed under seven other versions of the name: "Regan Outdoor Advertising," "Reagan Inc," "Reagan Outdoor," "Reagan Outdoor Adertising," "Reagan Outdoor Advertising, Inc.," "Reagan Outdoor Advertising Operating Account" and "Reagan Outdoor Advertising Operation."</p>
 
 <h3>Who paid Reagan the most</h3>
 <div class="bars" id="toppayers"></div>
 <p class="note">Not counted: two payments filed to the payee name "Reagan" alone, with no other identifier (Stephanie Hollist, $1,770 on June 10; Trevor Lee, $220.10 on April 3). The amounts look like Reagan's other charges, but a matching amount doesn't prove who was paid. They are listed separately below as unconfirmed until the campaigns' own reports or invoices show the vendor.</p>
 
-<h2>2. Eight campaigns on both lists</h2>
+<h2 id="sec2">2. Eight campaigns on both lists</h2>
 <div class="plain">
 <p style="margin-top:0"><b>Why these eight?</b> These are the campaigns we identified in both our 2026 Reagan contribution and expenditure searches. We matched every recipient name on the contribution list against every payer name on the confirmed expenditure list, and these eight are the only matches. A ninth, Trevor Lee, received a $1,000 gift from Reagan and paid $220.10 to a payee filed only as "Reagan"; we list him as unconfirmed. Inclusion shows a donor–vendor relationship; it does not establish preferential pricing, coordination or wrongdoing.</p>
-<p style="margin-bottom:0"><b>Cash or donated space?</b> The state's 2026 year files mark each gift. Of Reagan's 70 gifts, <b>14 ($49,676) are marked in-kind</b>, described as billboards, donated space or advertising, and <b>56 ($133,600) are cash</b>. For seven of these eight campaigns, Reagan's gift was donated billboard space or advertising, not cash; the campaign also paid Reagan for other advertising. Douglas Fiefia's $1,000 gift was cash. An in-kind gift can work like a discount, so a gift and a payment to the same campaign are not two separate cash transactions.</p>
+<p style="margin-bottom:0"><b>Cash or donated space?</b> The state's 2026 year files mark each gift. Of Reagan's 70 gifts, <b>14 ($49,676) are marked in-kind</b>, described as billboards, donated space or advertising, and <b>56 ($133,600) are cash</b>. For seven of these eight campaigns, Reagan's gift was donated billboard space or advertising, not cash; the campaign also paid Reagan for other advertising. Douglas Fiefia's $1,000 gift was cash. <b>Added Dec. 29:</b> his report also lists a $3,696 in-kind gift from "ROA" on May 19, the same amount his campaign paid Reagan on June 3. We don't count it, because the filing doesn't say which company "ROA" is. An in-kind gift can work like a discount, so a gift and a payment to the same campaign are not two separate cash transactions.</p>
 </div>
 <p class="note">Sorted by what the campaign paid Reagan, largest first.</p>
 <div class="tbl-wrap" style="max-height:none"><table id="both"><thead><tr><th>Candidate</th><th class="num">Reagan gave</th><th>Cash or donated (candidate's report)</th><th class="num">Campaign paid Reagan</th><th style="min-width:160px">Side by side</th></tr></thead><tbody></tbody></table></div>
@@ -202,7 +240,33 @@ flowchart LR
 <p>In 2012, KSL reported that Reagan turned down a Davis County commission candidate's billboard about commissioner pay. Dewey Reagan called it negative campaigning. KSL also reported that an earlier voicemail to the candidate from "Reagan's Marc Davey" gave another reason: the commission was one of the company's landlords. Dewey Reagan told KSL the decision had nothing to do with supporting one candidate over another (KSL, May 31, 2012). In 2015, news outlets reported that Bill and Dewey Reagan ran a PAC, Utahns for Independent Government, that put up billboards for every Salt Lake City mayoral candidate except the incumbent (Utah Policy, Fox 13, KSL, 2015).</p>
 <p>In July 2024, Scenic Utah, a nonprofit led by former Salt Lake City Mayor Ralph Becker, sent the Federal Highway Administration and UDOT a list of 29 billboards across the state it says are illegal or nonconforming, including a set of Reagan boards along I-15 in Orem. As of that report, neither agency had found any of them illegal (Deseret News / KSL, July 2024). In 2024, a Reagan Outdoor lobbyist, Nate Sechrest, spoke for a bill on billboards along scenic byways, which Scenic Utah opposed (Salt Lake Tribune, Jan. 15, 2024). These are disputes over where boards stand, not over campaign ads; we include them because they show the company's business is shaped by state law and state agencies.</p>
 
-<h2>3. The rules: TV must sell to both sides. Billboards don't have to.</h2>
+<h2 id="public">Public money and billboards</h2>
+<div class="plain"><p style="margin:0"><b>In plain words:</b> Governments pay billboard companies for two main reasons. They rent ads, and they pay to move signs that stand in the way of a road or public project. State law makes the government that causes the move pay for it. This is taxpayer money. It is separate from the campaign gifts above, and we never add the two together.</p></div>
+
+<h3>Four payments, and what we know about each</h3>
+<div class="pm" role="img" aria-label="Bar chart: UDOT $417,555.86 reported by KUTV; Greater Salt Lake Municipal Services District $164,750.62 paid; Washington City $50,000 agreed; Sevier County $11,300 paid"><div class="row"><div class="lab"><span>Utah Department of Transportation<br><small>moving one I-15 billboard · Reported by KUTV</small></span><span>$417,555.86</span></div><div class="trk"><div class="f rep" style="width:100.00%"></div></div></div><div class="row"><div class="lab"><span>Greater Salt Lake Municipal Services District<br><small>a "structure move" in Kearns · Paid</small></span><span>$164,750.62</span></div><div class="trk"><div class="f paid" style="width:39.46%"></div></div></div><div class="row"><div class="lab"><span>Washington City<br><small>settling a lawsuit over two billboards · Agreed to pay</small></span><span>$50,000</span></div><div class="trk"><div class="f owed" style="width:11.97%"></div></div></div><div class="row"><div class="lab"><span>Sevier County<br><small>county total for fiscal year 2026 · Paid</small></span><span>$11,300</span></div><div class="trk"><div class="f paid" style="width:2.71%"></div></div></div></div>
+<p class="note" style="font-size:16px">Solid navy: a government payment record shows it. Gold: a signed agreement, but we haven't seen proof it was paid. Striped: a news outlet saw the check and invoices, and we haven't. The table has the record for each.</p>
+
+<div class="tbl-wrap" style="max-height:none"><table class="stack"><thead><tr><th>Who pays</th><th class="num">Amount</th><th>What the record says</th><th>Status</th></tr></thead><tbody>
+<tr><td><b>Greater Salt Lake Municipal Services District</b></td><td class="num">$164,750.62</td><td>"Structure Move for 4150 S 4700 W Kearns," paid Jan. 23, 2025 (<a href="https://www.utah.gov/pmn/files/1269961.pdf#page=19">check register, p. 19</a>).</td><td><span class="st paid">Paid</span></td></tr>
+<tr><td><b>Washington City</b></td><td class="num">$50,000</td><td>The city sued over two billboards that had stood on city land (case no. 230500865). The council approved a settlement 5-0 on Sept. 23, 2026. The city agreed to pay part of Reagan's legal costs within 14 days of Oct. 1, and neither side admitted fault (<a href="https://drive.google.com/file/d/1M5gop_x5zh7yAJwceF3LU_JZWDaTSREu/view">agreement, sections 3 and 6</a>).</td><td><span class="st owed">Agreed</span><br>Proof of payment not seen</td></tr>
+<tr><td><b>Sevier County</b></td><td class="num">$11,300</td><td>County total for fiscal year 2026 (<a href="https://old.transparent.utah.gov/vendet.php?name=Reagan%20Outdoor">state vendor search</a>). In December 2025 the county commission approved renting a billboard near Salina to advertise Fremont Indian State Park (<a href="https://www.utah.gov/pmn/files/1380423.pdf#page=3">minutes</a>). The minutes don't give the price.</td><td><span class="st paid">Paid</span></td></tr>
+<tr><td><b>Utah Department of Transportation</b></td><td class="num">$417,555.86</td><td><a href="https://kutv.com/news/local/utah-billboard-relocation-raises-questions-about-taxpayer-costs">KUTV reported Dec. 11</a> that a state check dated Oct. 8, 2026 paid Reagan to move one billboard for the I-15 widening. The invoice included $181,300 for a new structure. UDOT had valued the old sign at $195,600. A UDOT spreadsheet listed $500,000 as the most it would pay for moving expenses, but the agreement itself set no maximum.</td><td><span class="st rep">Reported</span><br>We have not seen the check, invoice or agreement</td></tr>
+</tbody></table></div>
+<p><b>The larger picture:</b> the state auditor's website lists $10,961,198.58 in payments from Utah public bodies to vendors named Reagan Outdoor, fiscal years 2009 to 2027 so far, and another $897,593.26 under the company's legal name, ROA General (<a href="https://old.transparent.utah.gov/vendet.php?name=Reagan%20Outdoor">search one</a>, <a href="https://old.transparent.utah.gov/vendet.php?name=ROA%20General">search two</a>, both read Dec. 30). These lists cover ads and sign moves together. The state says the data is raw and unaudited, and the Kearns and Sevier payments are part of it.</p>
+
+<h3>What UDOT says, and what its critics say</h3>
+<div class="three">
+<div><h3>UDOT</h3><p style="margin:0">It told KUTV it follows state and federal law, that the critics' figures are inaccurate, and that this move needed a new site and technical work. It said costs vary with ground conditions and local rules.</p></div>
+<div><h3>Scenic Utah</h3><p style="margin:0">The nonprofit filed a complaint with the state auditor. It says UDOT should have compared the old sign's value with the cost of moving it. It puts the old sign's value at $88,320. That is the group's own estimate, not an appraisal.</p></div>
+<div><h3>The open question</h3><p style="margin:0">State law says the agency "shall pay the costs related to the relocation, remodeling, or acquisition" (<a href="https://le.utah.gov/xcode/Title72/Chapter7/C72-7-S510_2025050720250507.pdf#page=1">72-7-510(7)</a>). A federal rule caps payment for the <i>direct loss</i> of a sign at the lower of two figures: its worn-down value or the cost to move it (<a href="https://www.law.cornell.edu/cfr/text/49/24.301">49 CFR 24.301(f)</a>). KUTV reported that the records don't settle which one applies.</p></div>
+</div>
+
+<h3>How many signs are in the way?</h3>
+<p>Reagan told UDOT in a letter dated Nov. 3, 2023 that the I-15 plan from Farmington to Salt Lake City would affect <b>18 of its billboards and three large parcels</b>. The letter, signed by general manager Dewey Reagan, said the work "will be very expensive for the Tax Payers" and asked to work with UDOT to reduce how many signs had to be moved or condemned (<a href="https://i15eis.udot.utah.gov/wp-content/uploads/2024/10/I-15_FEIS_09B_Email_Attachments.pdf#page=21">UDOT environmental study, pp. 9B-19 to 9B-22</a>). This is the company's own list of signs that might be affected. It isn't a list of signs that were moved or paid for, and we have not found one.</p>
+<p>North Salt Lake planned for this in 2024. Its council voted 5-0 on Sept. 17 for an agreement with Reagan. Two signs on the Storage City property stay put until the freeway is widened, and Reagan agreed not to move any sign into the town center (<a href="https://www.utah.gov/pmn/files/1177185.pdf#page=9">minutes, pp. 9–11</a>).</p>
+
+<h2 id="sec3">3. The rules: TV must sell to both sides. Billboards don't have to.</h2>
 <p>Federal law treats broadcast stations differently from billboard companies. If a TV or radio station lets one legally qualified candidate use its airtime, it must give equal opportunities to the other candidates for that office, and it has no power to censor what they say (47 U.S.C. § 315(a)). No federal law puts that duty on outdoor advertising.</p>
 <p>At least one state does. Since 1965, Minnesota law has made it unlawful for an outdoor advertising company to discriminate in providing space based on "race, color, creed or political affiliation." The company still doesn't have to sell to anyone unwilling to pay its rates (Minn. Stat. § 325E.24). Utah has no similar law that we found.</p>
 <div class="mermaid">
@@ -216,7 +280,7 @@ flowchart TB
 </div>
 <p>Utah lawmakers have taken up billboards and signs in recent sessions:</p>
 <ul>
-<li><b>H.B. 198 (2025), "Highway Expansion Impacts on Signage Amendments,"</b> sponsored by Rep. Val Peterson. It changed the rules for moving or raising billboards when road work blocks them. A summary of the Senate Economic Development and Workforce Services Committee hearing records a Reagan Outdoor Advertising representative speaking in support. Reagan gave Rep. Peterson $1,500 in 2026.</li>
+<li><b>H.B. 198 (2025), "Highway Expansion Impacts on Signage Amendments,"</b> sponsored by Rep. Val Peterson. It changed the rules for moving or raising billboards when road work blocks them. A summary of the Senate Economic Development and Workforce Services Committee hearing records a Reagan Outdoor Advertising representative speaking in support. Reagan gave Rep. Peterson $1,500 in 2026. <b>Added Dec. 29:</b> the <a href="https://le.utah.gov/interim/2025/pdf/00001939.pdf#page=1">official minutes</a> for March 4, 2025 name him: Dewey Reagan, general manager. UDOT's legislative director also spoke for the bill. Gary Uresk of the Great Salt Lake Scenic Byway and Kate Kopischke of Scenic Utah spoke against it. Sen. John D. Johnson, the bill's Senate sponsor, moved to pass it, and the vote was 5-0 with one absent. Two of the five yes votes, Sens. Derrin Owens and Karen Kwan, received Reagan gifts more than a year later ($1,000 in cash and $2,719 in donated space). The records don't connect the vote and the gifts.</li>
 <li><b>H.B. 33 (2026), "Political Signs Amendments,"</b> primary sponsor Rep. Jordan Teuscher, Senate sponsor Sen. Evan Vickers. The bill as introduced required a political sign's "paid for by" disclosure to be "reasonably legible" to someone standing near the sign. The version that passed kept a readability rule only for billboards (text "large enough to be easily readable by an ordinary observer at a reasonable distance") and dropped it for ordinary signs. It also shrank the exemption for small signs from 4 by 8 feet to under 24 by 18 inches, so more signs will need a "paid for by" line. Those changes take effect Jan. 1, 2027 (le.utah.gov, H.B. 33 introduced and enrolled). Reagan gave Sen. Vickers $1,000 and Conservative Millennials PAC, whose officers include Rep. Teuscher, $1,000 in 2026.</li>
 <li><b>2027:</b> no bill requests had been filed under the Legislature's "Signs and Billboards" subject as of Nov. 17, 2026 (le.utah.gov, 2027 General Session).</li>
 <li><b>Added Dec. 26, 2026: <a href="https://le.utah.gov/~2027/bills/static/HB0070.html">H.B. 70</a> (2027)</b>, "Political Advertising Amendments," primary sponsor Rep. Sahara Hayes, brings back much of H.B. 112. It would name social media platforms in the "paid for by" rule. It sets fines of $1,000 per ad in state, legislative, federal and school board races, and $500 in local ones. It does not name text messages. It was numbered Dec. 9 and has no hearing yet. If it passes, it takes effect May 5, 2027 (bill text, lines 36, 494–514, 523).</li>
@@ -230,22 +294,28 @@ flowchart TB
 <div class="ev"><b>Summer 2015</b> · Utahns for Independent Government, led by Bill and Dewey Reagan, puts up billboards in the Salt Lake City mayor's race.</div>
 <div class="ev"><b>Dec. 13, 2017</b> · Election Hive LLC is formed.</div>
 <div class="ev"><b>2022</b> · Utahns for Safer Communities reports $125,000 from Mike Schultz and pays Chase Marketing Group $100,657 for advertising before the general election.</div>
+<div class="ev"><b>Nov. 3, 2023</b> · Reagan tells UDOT that 18 of its billboards could be affected by the I-15 widening.</div>
+<div class="ev"><b>Sept. 17, 2024</b> · North Salt Lake approves a billboard relocation agreement with Reagan, 5-0.</div>
 <div class="ev"><b>Oct.–Dec. 2024</b> · Preserving Utah Values PAC sends mailers and texts attacking Democratic lawmakers while reporting $0; after complaints, a later report shows House Speaker Mike Schultz gave it $120,000.</div>
+<div class="ev money"><b>Jan. 23, 2025</b> · The Greater Salt Lake Municipal Services District pays Reagan $164,750.62 for a "structure move" in Kearns.</div>
 <div class="ev"><b>2025 session</b> · H.B. 198 changes the rules for moving billboards blocked by road work; a Reagan representative speaks in support at the Senate committee.</div>
 <div class="ev"><b>March 2025</b> · The Utah Attorney General's Office charges 11 signature gatherers with forgery from the 2024 cycle; at least five had worked for Gathering Inc.</div>
 <div class="ev"><b>2026 session</b> · H.B. 33 passes: billboards must carry a readable "paid for by" line, and fewer small signs are exempt. Both take effect Jan. 1, 2027.</div>
+<div class="ev"><b>March 3, 2026</b> · H.B. 112, which would have covered social media ads and set fines, fails 2-3 in a Senate committee.</div>
 <div class="ev money"><b>Jan.–June 2026</b> · Reagan gives to leadership and party PACs; Adams Leadership PAC gets $11,000.</div>
 <div class="ev"><b>June 2026</b> · A Democratic consultant's PAC sends "Republicans Against" mailers in the Box Elder County Commission GOP primary.</div>
 <div class="ev money"><b>Sept. 14, 2026</b> · Reagan gives Gov. Spencer Cox $50,000.</div>
 <div class="ev money"><b>Sept.–Oct. 2026</b> · Campaigns pay Reagan $61,563.08 in the two months before the election.</div>
-<div class="ev"><b>March 3, 2026</b> · H.B. 112, which would have covered social media ads and set fines, fails 2-3 in a Senate committee.</div>
 <div class="ev"><b>June 2026</b> · Make Liberty Win's mailers in Sen. Stuart Adams's primary show AI-generated images; Salt Lake Indivisible postcards carry no "paid for" line.</div>
+<div class="ev money"><b>Oct. 1, 2026</b> · Washington City's $50,000 settlement with Reagan takes effect.</div>
+<div class="ev money"><b>Oct. 8, 2026</b> · Date on a $417,555.86 state check to Reagan for moving one I-15 billboard, as reported by KUTV on Dec. 11.</div>
 <div class="ev"><b>Oct. 24, 2026</b> · Roy City Citizens' organizer tells the Hive he is the group's only funder; as of Nov. 17, no report seen.</div>
 <div class="ev"><b>Oct. 2026</b> · Senate District 21 voters get a mailer from "10,000 Integrity Trackers" with no visible "paid for by" line.</div>
 <div class="ev"><b>Nov. 17, 2026</b> · No 2027 "Signs and Billboards" bill requests filed yet.</div>
+<div class="ev"><b>Jan. 10, 2027</b> · Year End campaign reports are due.</div>
 </div>
 
-<h2>4. Mailers: who's paying for what lands in your mailbox</h2>
+<h2 id="sec4">4. Mailers: who's paying for what lands in your mailbox</h2>
 <p>State law requires a mailed political ad to say who paid for it. If no candidate authorized it, it must also say that (Utah Code 20A-11-901).</p>
 <ul>
 <li><b>A candidate's own mailer.</b> A reader sent us a 2026 mailer from Speaker Mike Schultz's House District 12 campaign. Its fine print reads "Paid for by Elect Mike Schultz."</li>
@@ -255,7 +325,7 @@ flowchart TB
 <li><b>Missing lines are common, and the fix is a notice.</b> The Lieutenant Governor's Office called a missing "paid for by" line on a mailer "a fairly common mistake" and said it has a standard procedure to notify the candidate (Salt Lake Tribune, Aug. 6, 2025, Lehi; Aug. 7, 2025, Hurricane). The notice reminds the candidate that full compliance is expected going forward; the news reports describe no fine.</li>
 </ul>
 
-<h2>5. Negative and unsigned mailers</h2>
+<h2 id="sec5">5. Negative and unsigned mailers</h2>
 <p>Utah's attribution rule covers mailers, billboards, broadcast, print and "any other type of general public political advertising." An ad must clearly say who paid for it. An ad a candidate didn't authorize must also say it "is not authorized by any candidate or candidate's committee." Through 2026, lawn signs up to 4 by 8 feet, bumper stickers, pins and buttons are exempt (Utah Code 20A-11-901). Starting Jan. 1, 2027, H.B. 33 shrinks the sign exemption to signs smaller than 24 by 18 inches, or a candidate's own sign that names the candidate. The rule is about <b>who paid</b>. It doesn't check whether what the ad says is true.</p>
 <p>Six cases from our research and news reports show where the money is hard to see, and one shows enforcement working:</p>
 <div class="cards" id="mailcards"></div>
@@ -281,7 +351,7 @@ flowchart TB
 <p>In Roy, the "Vote FOR" mailer on the Prop. 10 tax referendum came from Roy City Citizens. Its organizer, Randy Scadden, told the Hive in writing on Oct. 24, 2026, that he is the group's only funder, and the Hive said it would report it that way until the group files its report. As of Nov. 17, 2026, we have no update and have not seen the group's report. The full exchange is in the <a href="https://webercountyhive-coder.github.io/referendum/roy-prop-10-tax-referendum.html">Roy case file</a>.</p>
 <div class="plain"><p style="margin:0"><b>What the record shows across these cases:</b> the rules require a name on the ad and a report with the state, but the money behind an attack can surface after voters have already received it, or under a name that doesn't say who's behind it. When the Lieutenant Governor's Office got complaints about a PAC reporting $0, its stated next step was to try to contact the PAC and then forward the complaint to the Attorney General (Salt Lake Tribune, Dec. 4, 2024).</p></div>
 
-<h2>6. The firms behind the campaigns</h2>
+<h2 id="sec6">6. The firms behind the campaigns</h2>
 <p>A few firms are paid by many campaigns. Their own websites and state business records show who runs them.</p>
 <p class="note">Tap a card to flip it.</p>
 <div class="cards" id="cards"></div>
@@ -320,10 +390,12 @@ flowchart TB
 
 <h2>People named on this page, and why</h2>
 <ul>
-<li><b>Dewey and Bill Reagan</b>: named in 2015 news reports as leading Utahns for Independent Government; Dewey Reagan was quoted by KSL in 2012.</li>
+<li><b>Dewey and Bill Reagan</b>: named in 2015 news reports as leading Utahns for Independent Government; Dewey Reagan was quoted by KSL in 2012. Dewey Reagan, the company's general manager, also wrote to UDOT in 2023, spoke for H.B. 198 in 2025 and signed the Washington City settlement in 2026.</li>
+<li><b>Gary Uresk</b>: spoke against H.B. 198 in 2025 as chair of the Great Salt Lake Scenic Byway. KUTV quoted him in December 2026 as a Scenic Utah volunteer and former Woods Cross city manager.</li>
+<li><b>Sens. Derrin Owens and Karen Kwan</b>: voted for H.B. 198 in committee in 2025 and received 2026 gifts from Reagan.</li>
 <li><b>Nathaniel Sechrest</b>: the PAC's treasurer in 2015 news reports, and a registered lobbyist for R.O.A. General, Inc. dba Reagan Outdoor Advertising since Jan. 4, 2013. The state register also lists L. Tasman Biesinger, Nancy Sechrest, Scott Howell, Leslie Van Frank, Michael Green and Jordan Garn for Reagan under its three filed names.</li>
 <li><b>Gov. Spencer Cox</b>: received Reagan's largest 2026 gift, $50,000. Election Hive is his campaign's largest documented vendor (see <a href="follow-the-money-uwha.html">Case 02</a>).</li>
-<li><b>Rep. Val Peterson, Rep. Jordan Teuscher, Sen. Evan Vickers</b>: sponsors of the two sign and billboard bills above.</li>
+<li><b>Rep. Val Peterson, Sen. John D. Johnson, Rep. Jordan Teuscher, Sen. Evan Vickers</b>: sponsors of the two sign and billboard bills above.</li>
 <li><b>Matthew Lusty</b>: listed as manager of Election Hive and Honey Communications (see <a href="follow-the-money-uwha.html">Case 02</a> and <a href="gambling-money-utah.html">Case 17</a>).</li>
 <li><b>Casey Hill, Spencer Stokes, Tanner Leatham, Matthew Holton</b>: listed as officers or members of the firms in section 6.</li>
 <li><b>Sen. Stuart Adams, Jim Alvey, Katrina Gibson, Steve Waldrip</b>: campaigns whose reports we used for the firm payments.</li>
@@ -331,11 +403,26 @@ flowchart TB
 
 <div class="fair"><b>For fairness:</b> The transactions shown here do not, by themselves, establish wrongdoing. Reagan has said in the past that political giving lets it tell its story and doesn't decide how laws come out (KSL, 2005). Reagan's 2026 gifts went to Republicans and Democrats, including Democrats Angela Romero, Stephanie Pitcher, Karen Kwan and Sahara Hayes. The records show how few firms touch so many campaigns, and that some of them both sell to candidates and fund them. They don't show why anyone gave or what anyone was charged.</div>
 
-<h2>Graded by the Collective Rubric</h2>
+<h2 id="views">Three ways to see it</h2>
+<div class="three">
+<div><h3>Could help the public</h3><p style="margin:0">Every gift and payment we list has a date, a name and an amount anyone can look up. H.B. 33 makes billboards carry a readable "paid for by" line starting Jan. 1, 2027. State law also gives sign owners a way to move a sign instead of losing it.</p></div>
+<div><h3>Could cost the public</h3><p style="margin:0">Taxpayers pay when a project forces a sign to move. KUTV reported that one I-15 move included $181,300 for a new structure, and that the agreement set no maximum. Campaign reports don't show ad rates, so voters can't tell whether every candidate got the same deal.</p></div>
+<div><h3>Not known yet</h3><p style="margin:0">How many I-15 signs have been moved and what each one cost. Whether the state auditor will review the payment. What Reagan charged each campaign. No record we read shows that a gift changed a vote, a contract or a payment.</p></div>
+</div>
+<h3>What each side would ask</h3>
+<ul>
+<li><b>The public:</b> What did we pay, and what did we get for it?</li>
+<li><b>Government:</b> How do we keep a road project on schedule and still follow the relocation law?</li>
+<li><b>Business:</b> If a road takes our sign, are we made whole?</li>
+<li><b>An auditor:</b> Is there an agreement, an invoice, an appraisal and a cost comparison in the file for every sign?</li>
+</ul>
+
+<h2 id="grade">Graded by the Collective Rubric</h2>
+<p class="note"><b>Dec. 29, 2026:</b> the grades below were set in November and have not changed. They cover campaign marketing money, not the public payments added today.</p>
 <p class="note">These grades are not a personal opinion. They are The Weber County Hive's standing, published five-part rubric, applied the same way to every bill, official, board and money system we cover. <b>C</b> means the law's minimum was met. <b>A</b> or <b>B</b> means the public got more than the minimum. <b>D</b> or <b>F</b> means gaps the public can't see past or checks that are weak or missing. Here we grade <b>the system</b> the records show, not any one person or company.</p>
 <div class="tbl-wrap" style="max-height:none"><table><thead><tr><th>Criterion</th><th>Grade</th><th>Why, from the record</th></tr></thead><tbody>
 <tr><td><b>Power</b><br><span class="note">Does it add or remove a check on power the public would otherwise have no say over?</span></td><td style="font-size:26px;font-weight:700">D</td><td>A billboard company can choose which candidates get space, and Utah has no equal-access rule like broadcasters have or Minnesota has. The same company gives to the lawmakers who write its rules: a Reagan representative supported H.B. 198 at committee, and Reagan gave the bill's sponsor $1,500. A handful of firms with shared officers touch many campaigns.</td></tr>
-<tr><td><b>Transparency</b><br><span class="note">Can the public actually see the process?</span></td><td style="font-size:26px;font-weight:700">D</td><td>Gifts and payments are filed and public, so the minimum is met for Reagan's money. But the state's search shows no totals, splits one company across five spellings, and only the downloadable year files show which gifts were donated space. Outside mailers can arrive with no visible payer ("10,000 Integrity Trackers") or from groups whose money shows up as $0 or only on a later report (Preserving Utah Values in 2024; Utahns for Safer Communities in 2026). H.B. 33 will require more signs to name a payer starting in 2027, but its readability rule covers billboards only.</td></tr>
+<tr><td><b>Transparency</b><br><span class="note">Can the public actually see the process?</span></td><td style="font-size:26px;font-weight:700">D</td><td>Gifts and payments are filed and public, so the minimum is met for Reagan's money. But the state's search shows no totals, splits one company across eight versions of its name, and only the downloadable year files show which gifts were donated space. Outside mailers can arrive with no visible payer ("10,000 Integrity Trackers") or from groups whose money shows up as $0 or only on a later report (Preserving Utah Values in 2024; Utahns for Safer Communities in 2026). H.B. 33 will require more signs to name a payer starting in 2027, but its readability rule covers billboards only.</td></tr>
 <tr><td><b>Financial Accountability</b><br><span class="note">Who actually pays, and is that disclosed plainly?</span></td><td style="font-size:26px;font-weight:700">C</td><td>Every payment we checked has a date, payer and amount, and in-kind gifts are marked with a description, which is the legal minimum. No report shows rates, how many boards, or the terms other candidates got. Some payees are filed as just "Reagan," and party postage is filed as "State Indicia" without naming the party.</td></tr>
 <tr><td><b>Environmental Impact</b><br><span class="note">Is the effect on land, water and wildlife a real constraint?</span></td><td style="font-size:26px;font-weight:700">N/A</td><td>Campaign money records don't measure this. Billboards do affect how roadsides look, and H.B. 198 made it easier to raise or move boards blocked by road work, but these records give us nothing to grade it on.</td></tr>
 <tr><td><b>Community Impact</b><br><span class="note">Who bears the cost or holds a stake, and did they get real standing to be heard?</span></td><td style="font-size:26px;font-weight:700">D</td><td>Voters receive the ads and can't see prices, terms or, sometimes, who paid. Candidates without connections to the few firms that run many campaigns start behind. Attack mailers in 2022, 2024 and 2026 came from groups whose money showed up late, as $0, or not at all.</td></tr>
@@ -347,7 +434,7 @@ flowchart TB
 <div class="tbl-wrap" style="max-height:none"><table><thead><tr><th>Law or decision</th><th>Verdict</th><th>Why</th></tr></thead><tbody>
 <tr><td>Utah Code 20A-11-901, "paid for by" rule</td><td><b>Help</b></td><td>Requires a payer's name on mailers, billboards and broadcast ads. Gaps: small signs and pins are exempt, and the rule doesn't reach whether claims are true.</td></tr>
 <tr><td>H.B. 33 (2026), Political Signs Amendments</td><td><b>Mixed</b></td><td>Helps: starting Jan. 1, 2027, billboards must carry a readable "paid for by" line, and the exemption shrinks from signs up to 4 by 8 feet to signs under 24 by 18 inches. Falls short: the readability rule for ordinary signs was in the introduced bill and dropped before passage.</td></tr>
-<tr><td>H.B. 198 (2025), Highway Expansion Impacts on Signage</td><td><b>Mixed</b></td><td>Deals with a real problem (road work blocking existing boards) in a way that serves billboard owners; the industry supported it at committee. We found no public cost figure in the record we read.</td></tr>
+<tr><td>H.B. 198 (2025), Highway Expansion Impacts on Signage</td><td><b>Mixed</b></td><td>Deals with a real problem (road work blocking existing boards) in a way that serves billboard owners; the industry supported it at committee. <b>Updated Dec. 29:</b> the Legislature's <a href="https://pf.utleg.gov/public-web/sessions/2025GS/fiscal-notes/HB0198S04.fn.pdf">fiscal note</a> said the bill "likely will not materially impact" state spending. The rule that government pays moving costs was already in the law. The bill widened where a displaced sign can go (<a href="https://le.utah.gov/Session/2025/bills/enrolled/HB0198.pdf#page=3">enrolled bill, lines 64–96</a>).</td></tr>
 <tr><td>Enforcement when a PAC reports $0 while advertising</td><td><b>Neutral</b></td><td>A process exists (complaint, contact attempt, referral to the Attorney General), but in 2024 the donor became public only after the election.</td></tr>
 <tr><td>Equal access to billboard space</td><td><b>Gap</b></td><td>No Utah law that we found. Broadcasters face a federal equal-opportunity rule; Minnesota bars billboard companies from refusing space over political affiliation.</td></tr>
 <tr><td>S.B. 131 (2024), AI disclosure in political ads</td><td><b>Help</b></td><td>Requires a label when a political ad uses AI-made images, video or audio. In force since May 1, 2024.</td></tr>
@@ -388,11 +475,11 @@ flowchart TB
 <li><b>Cash vs. donated space.</b> The search results don't mark in-kind gifts; the state's downloadable year files do, and we used them.</li>
 <li><b>Prices and terms.</b> No report shows the rate, how many boards, how long, or what other candidates were offered.</li>
 <li><b>Federal races and city races.</b> We searched state filings only, not FEC records or city clerks' filings.</li>
-<li><b>Other spellings.</b> We found five. If a gift was filed under a spelling we didn't search, it isn't here.</li>
+<li><b>Other spellings.</b> We found eight, plus one filed only as "ROA." If a gift was filed under a spelling we didn't search, it isn't here.</li>
 <li><b>Other billboard companies.</b> This page covers Reagan. YESCO and Saunders Outdoor also appear in 2026 reports and are not counted here.</li>
 </ul></div>
 
-<h2 class="qs-h">Questions to ask, and whom to ask</h2>
+<h2 id="ask" class="qs-h">Questions to ask, and whom to ask</h2>
 <div class="qs">
 <h3>For billboard companies</h3>
 <ol>
@@ -400,13 +487,24 @@ flowchart TB
 <li>What political ads have you declined, and why?</li>
 <li>When you give a campaign donated space, how is it valued and reported?</li>
 </ol>
-<h3>For your state legislators (<a href="https://le.utah.gov">le.utah.gov</a>)</h3>
+<h3>For UDOT, about I-15 billboards (<a href="https://www.udot.utah.gov">udot.utah.gov</a>)</h3>
 <ol start="4">
+<li>Which billboards have been moved for the I-15 widening, and what did each one cost?</li>
+<li>Can the public see the agreement, invoice, appraisal and check for the $417,555.86 payment KUTV reported?</li>
+<li>Did UDOT compare the old sign's value with the cost of moving it before it signed?</li>
+</ol>
+<h3>For the State Auditor (<a href="https://auditor.utah.gov">auditor.utah.gov</a>)</h3>
+<ol start="7"><li>Will the office review the billboard complaint, and will the findings be public?</li></ol>
+<h3>For Washington City (<a href="https://washingtoncity.org">washingtoncity.org</a>)</h3>
+<ol start="8"><li>Has the $50,000 been paid, and what did the city spend on its own lawyers in the case?</li></ol>
+<h3>For your state legislators (<a href="https://le.utah.gov">le.utah.gov</a>)</h3>
+<ol start="9">
+<li>Should the law cap what taxpayers pay to replace a billboard?</li>
 <li>Should billboard companies have an equal-access rule like broadcasters, or like Minnesota's?</li>
 <li>H.B. 33's first version required the "paid for by" line on ordinary signs to be readable up close. Why was that dropped?</li>
 </ol>
 <h3>For the Lieutenant Governor's Office (<a href="https://disclosures.utah.gov">disclosures.utah.gov</a>)</h3>
-<ol start="6">
+<ol start="12">
 <li>Can the disclosure site show totals and group a company's different spellings together?</li>
 <li>The year files show whether a gift was cash or in-kind. Can the search results show it too?</li>
 <li>Who reviews mailers like the "10,000 Integrity Trackers" one that show no "paid for by" line?</li>
@@ -436,10 +534,21 @@ flowchart TB
 </ul>
 
 <h2>How we checked</h2>
-<p>A tip came in with two tables: Reagan's 2026 gifts ($175,956, 64 rows) and payments to Reagan ($93,725.73). We searched disclosures.utah.gov Advanced Search for 2026 Contributions under "Reagan Outdoor," "Regan," "Reagan Inc" and "reagan outdoor," and 2026 Expenditures with payee "Reagan," and read every page. All 64 of the tip's gifts matched to the dollar. We found six more gifts filed under other spellings or filed later (Fiefia, Winterton, Albrecht, Plumb, Benson, Fitisemanu: $7,320). The tip's payment total, $93,725.73 in 36 entries, matched the state's search results. The state's downloadable 2026 year file, pulled the same day, includes 35 of those 36; Jill Koford's $5,630 payment dated Oct. 26 appears in the search results but not in the year file, so it may have been changed or is still being processed. We kept it in the total and note it here. two more payments filed to payee "Reagan" alone (Hollist, Lee: $1,990.10) are listed separately as unconfirmed. The tip's grand total of $269,681 added the two tables together; we keep them apart because one is gifts from Reagan and the other is payments to Reagan. We then downloaded the state's 2026 year files for candidates, PACs and political parties (100,202 transactions) and used them for cash vs. in-kind, the vendor totals in section 6 and the follow-up filings in section 5. We left out Reagan Airport travel, the Utah Reagan Caucus and people whose last name is Reagan.</p>
+<p>A tip came in with two tables: Reagan's 2026 gifts ($175,956, 64 rows) and payments to Reagan ($93,725.73). We searched disclosures.utah.gov Advanced Search for 2026 Contributions under "Reagan Outdoor," "Regan," "Reagan Inc" and "reagan outdoor," and 2026 Expenditures with payee "Reagan," and read every page. All 64 of the tip's gifts matched to the dollar. We found six more gifts filed under other spellings or filed later (Fiefia, Winterton, Albrecht, Plumb, Benson, Fitisemanu: $7,320). The tip's payment total, $93,725.73 in 36 entries, matched the state's search results. The state's downloadable 2026 year file, pulled the same day, includes 35 of those 36; Jill Koford's $5,630 payment dated Oct. 26 appears in the search results but not in the year file, so it may have been changed or is still being processed. We kept it in the total and note it here. <b>Dec. 29 check:</b> the state's newest file still leaves out that payment. It shows 35 payments, $88,095.73. Two more payments filed to payee "Reagan" alone (Hollist, Lee: $1,990.10) are listed separately as unconfirmed. The tip's grand total of $269,681 added the two tables together; we keep them apart because one is gifts from Reagan and the other is payments to Reagan. We then downloaded the state's 2026 year files for candidates, PACs and political parties (100,202 transactions) and used them for cash vs. in-kind, the vendor totals in section 6 and the follow-up filings in section 5. We left out Reagan Airport travel, the Utah Reagan Caucus and people whose last name is Reagan.</p>
+<p><b>Dec. 29, 2026 check:</b> we matched every one of the 70 gifts by recipient, date and amount to the state's 2026 file as pulled that day. Fifty-seven gifts, $118,976, are marked filed; 13, $64,300, are not. Searching the file for "Reagan" alone gives a different number, $182,500.46. It misses the two gifts filed as "Regan" and picks up ten small gifts from people named Reagan. We did not open every campaign's report page.</p>
 
 <details><summary>Sources</summary>
 <ul>
+<li><b>Added Dec. 29, 2026.</b> State 2026 year files for candidates and PACs, pulled Dec. 29, 2026 (<a href="https://disclosures.utah.gov">disclosures.utah.gov</a>)</li>
+<li>Washington City Resolution R2026-30 and <a href="https://drive.google.com/file/d/1M5gop_x5zh7yAJwceF3LU_JZWDaTSREu/view">settlement agreement</a>, effective Oct. 1, 2026</li>
+<li>Greater Salt Lake Municipal Services District <a href="https://www.utah.gov/pmn/files/1269961.pdf#page=19">check register, p. 19</a></li>
+<li>KUTV, Dec. 11, 2026: <a href="https://kutv.com/news/local/utah-billboard-relocation-raises-questions-about-taxpayer-costs">Utah billboard relocation raises questions about taxpayer costs</a></li>
+<li>UDOT, I-15 Farmington to Salt Lake City Final EIS, May 2024: <a href="https://i15eis.udot.utah.gov/wp-content/uploads/2024/10/I-15_FEIS_09B_Email_Attachments.pdf#page=21">Appendix 9B, Reagan letter and sign list</a></li>
+<li>North Salt Lake City Council, <a href="https://www.utah.gov/pmn/files/1177185.pdf#page=9">Sept. 17, 2024 minutes</a></li>
+<li>Sevier County Commission, <a href="https://www.utah.gov/pmn/files/1380423.pdf#page=3">December 2025 minutes</a></li>
+<li>Utah Code <a href="https://le.utah.gov/xcode/Title72/Chapter7/C72-7-S510_2025050720250507.pdf#page=1">72-7-510</a>; federal rule <a href="https://www.law.cornell.edu/cfr/text/49/24.301">49 CFR 24.301</a></li>
+<li>H.B. 198 (2025): <a href="https://le.utah.gov/Session/2025/bills/enrolled/HB0198.pdf#page=3">enrolled bill</a>; <a href="https://pf.utleg.gov/public-web/sessions/2025GS/fiscal-notes/HB0198S04.fn.pdf">fiscal note, 4th Substitute</a>; <a href="https://le.utah.gov/interim/2025/pdf/00001939.pdf#page=1">Senate committee minutes, March 4, 2025</a></li>
+<li>State Auditor, Transparent Utah vendor search: <a href="https://old.transparent.utah.gov/vendet.php?name=Reagan%20Outdoor">Reagan Outdoor</a>; <a href="https://old.transparent.utah.gov/vendet.php?name=ROA%20General">ROA General</a></li>
 <li><a href="https://www.sltrib.com/news/2025/07/31/utah-election-officials-rebuke/">Salt Lake Tribune, July 31, 2025</a>: Riverton mailer, "Postage paid by the Utah Republican Party," missing disclosure</li>
 <li><a href="https://www.kuer.org/politics-government/2025-10-23/utah-municipal-elections-are-nonpartisan-fyi-but-not-without-party-influence">KUER, Oct. 23, 2025</a>: Provo postcards and party postage</li>
 <li><a href="https://www.utgop.org/candidates">Utah Republican Party candidate resources</a> (Postage Discount Form)</li>
@@ -482,7 +591,7 @@ flowchart TB
 </main>
 
 
-<div class="hb-foot"><img src="hive-bee.png" alt=""><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span><span class="hb-tag">Independent · Accountability · Journalism</span><p class="hb-line">The Weber County Hive and Utah Hive Politics: the people's publication. We investigate what's best for the public as a whole, not for any party or special interest group. We report public records. You decide.</p><p class="hb-tips"><a class="hb-btn" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">Send a tip</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html">Tips we checked</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">See a mistake? Tell us</a></p><p class="hb-small">We never name tipsters. When we correct a page, the fix and its date are shown on the page.</p><p class="hb-small"><a href="index.html" style="color:#d4af37">The Ledger home</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/" style="color:#d4af37">Master Index (Hive library)</a> · <a href="https://webercountyhive.substack.com/" style="color:#d4af37">Read on Substack</a></p></div>
+<div class="hb-foot"><img src="hive-bee-mark.png" alt=""><span class="hb-name">Weber County Hive</span><span class="hb-sub">Utah Hive Politics</span><span class="hb-tag">Local roots &middot; Statewide reporting &middot; Public records &middot; You decide</span><p class="hb-line">The Weber County Hive and Utah Hive Politics: the people's publication. We investigate what's best for the public as a whole, not for any party or special interest group. We report public records. You decide.</p><p class="hb-follow"><b>Follow the Hive:</b> <a href="https://webercountyhive.substack.com/subscribe">Subscribe free on Substack</a> · <a href="https://www.youtube.com/@uthive">YouTube @uthive</a> · <a href="https://www.instagram.com/uthivepolitics/">Instagram @uthivepolitics</a> · <a href="https://www.facebook.com/1143312335530461">Facebook: Weber County Hive</a> · <a href="https://www.tiktok.com/@uthivepolitics">TikTok @uthivepolitics</a> · <a href="https://bsky.app/profile/webercountyhive.bsky.social">Bluesky</a></p><p class="hb-tips"><a class="hb-btn" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">Send a tip</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html">Tips we checked</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">See a mistake? Tell us</a></p><p class="hb-small">We never name tipsters. When we correct a page, the fix and its date are shown on the page.</p><p class="hb-small"><a href="index.html">The Ledger home</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/">Master Index (Hive library)</a> · <a href="https://webercountyhive.substack.com/">Read on Substack</a></p></div>
 
 <script src="reagan-2026-data.js"></script>
 <script>
@@ -519,7 +628,7 @@ table(ptbl,P,['date','payer','payeeAs','amount'],pTx,psum,'payments');
 utbl.tBodies[0].innerHTML=PU.map(x=>`<tr><td>${fd(x.date)}</td><td>${x.payer}</td><td>${x.payeeAs}</td><td class="num">${fmt(x.amount)}</td></tr>`).join('');
 // cards
 const C=[
- {n:'Reagan Outdoor Advertising',w:'Billboard company, Salt Lake City',big:'$183,276 given · $93,725.73 paid to it',b:['2026: 70 gifts to candidates, PACs and parties; largest $50,000 to Gov. Cox','2026: 36 payments to it from campaigns and groups, mostly advertising (two more filed to "Reagan" only are not counted)','Filed under at least five spellings','Registered lobbyists include Nathaniel Sechrest (since 2013)']},
+ {n:'Reagan Outdoor Advertising',w:'Billboard company, Salt Lake City',big:'$183,276 given · $93,725.73 paid to it',b:['2026: 70 gifts to candidates, PACs and parties; largest $50,000 to Gov. Cox','2026: 36 payments to it from campaigns and groups, mostly advertising (two more filed to "Reagan" only are not counted)','Filed under eight versions of its name, plus one possible gift filed only as "ROA"','Legal name: R.O.A. General, LLC, a Delaware company (formerly R.O.A. General, Inc., of Utah)','Dewey Reagan signed for it in October 2026 as president of its manager, Reagan Holding Company','Registered lobbyists include Nathaniel Sechrest (since 2013)']},
  {n:'Election Hive LLC',w:'Campaign consulting firm',big:'Formed Dec. 13, 2017',b:['Manager and registered agent: Matthew Lusty, 136 S. Main St., Ste. A200','Website testimonials: Rep. Blake Moore, AG Derek Brown, Sen. Chris Wilson, Rep. Anthony Loubet, Joann Brinton, Lori Maughan','Steve Waldrip\'s HD-8 campaigns paid it $39,483.93 in 10 payments, 2018–2022','Casey Hill was its registered lobbyist, Jan. 9, 2019–Sept. 10, 2024']},
  {n:'Honey Communications',w:'Digital advertising firm',big:'Same office as Election Hive',b:['State records list Matthew Lusty as manager','Katrina Gibson\'s 2026 reports: $10,576 for digital advertising plus $1,000 to "Honey" for data collection','Gibson also paid Election Hive $819.33']},
  {n:'Roost Communications',w:'Campaign media and strategy firm ("Roost Co.")',big:'$49,861.06 from Adams Leadership PAC',b:['Filed as Roost, Roost Company, Roost & Company, Roost Campaign Services','Members listed: Spencer Stokes and Matthew Holton (read from copies of the state record)','Jim Alvey\'s largest vendor: $21,187.99 through Nov. 2, 2026','Sen. Stuart Adams\'s campaign also paid Roost $50,000 on July 9, 2026','Utah Doers PAC reported $22,500 in independent expenditures through Roost supporting five candidates (Oct. 16, 2026)','Website names Rep. Celeste Maloy\'s campaign as a case study']},
